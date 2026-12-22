@@ -60,6 +60,19 @@ python3 scripts/publish_social.py --dry-run
 
 폰트: 워크플로가 `sudo apt-get install -y fonts-noto-cjk`로 설치합니다. 로컬에서는 Noto Sans CJK KR / AppleSDGothicNeo / Malgun Gothic을 자동 탐색하며, 필요 시 `COREBRIEF_FONT_PATH`, `COREBRIEF_MONO_FONT_PATH` 환경변수로 지정할 수 있습니다.
 
+## ⚠️ 워크플로 파일이 아직 등록되지 않았다면 (수동 1회 등록)
+
+Pickle의 GitHub 연결 앱 권한으로는 `.github/workflows/` 파일을 푸시할 수 없습니다 (`403: refusing to allow a GitHub App ... without workflows permission`).
+아래 파일만 GitHub 웹에서 **1회** 직접 저장해 주세요.
+
+1. https://github.com/kimnuo/corebrief-auto/new/main?filename=.github/workflows/corebrief.yml 열기
+   (또는 저장소 → **Add file → Create new file** → 파일명에 `.github/workflows/corebrief.yml` 입력)
+2. 이 저장소의 `setup/corebrief.workflow.yml` 내용을 전체 복사해 붙여넣기
+   - raw: https://raw.githubusercontent.com/kimnuo/corebrief-auto/main/setup/corebrief.workflow.yml
+3. **Commit changes** → 저장소 **Actions** 탭 → `CoreBrief Auto Publish` 확인 → **Run workflow**
+
+이후에는 매일 08:00 / 12:00 / 16:00 / 20:00 KST 에 자동 실행됩니다.
+
 ## 저장소 만들기 / 무료 Actions 확인
 
 1. GitHub에서 `kimnuo/corebrief-auto` **Public** 저장소 생성 (완료됨)

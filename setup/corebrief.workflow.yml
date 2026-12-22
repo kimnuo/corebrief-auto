@@ -1,0 +1,93 @@
+name: CoreBrief Auto Publish
+
+on:
+  schedule:
+    # 08:00, 12:00, 16:00, 20:00 KST  (= 23:00, 03:00, 07:00, 11:00 UTC)
+    - cron: "0 23,3,7,11 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build cards only (no publish, no commit)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: corebrief-auto-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Korean fonts (fonts-noto-cjk) and Python dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-noto-cjk
+          python -m pip install --upgrade pip -q
+          pip install -r requirements.txt
+          fc-list | grep -i "Noto Sans CJK" | head -5 || true
+
+      - name: "1) Fetch RSS & build cards (fetch_and_build.py)"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/fetch_and_build.py --dry-run
+          else
+            python scripts/fetch_and_build.py
+          fi
+
+      # Images must be publicly reachable before Threads/X fetch them,
+      # so the cards are committed & pushed BEFORE publishing.
+      - name: "2) Commit & push state/ + output/ (cards, bundle)"
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state output
+          if git diff --cached --quiet; then
+            echo "No state/output changes to commit"
+          else
+            git commit -m "chore(corebrief): auto update $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+          fi
+
+      - name: "3) Publish to Threads (@corebrief_kr) & X (@CoreBrief_gl)"
+        if: ${{ inputs.dry_run != true }}
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          PUBLIC_IMAGE_BASE_URL: ${{ secrets.PUBLIC_IMAGE_BASE_URL }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: python scripts/publish_social.py
+
+      - name: "4) Commit publish receipts (bundle publish status)"
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git add state output
+          if git diff --cached --quiet; then
+            echo "No publish status changes to commit"
+          else
+            git commit -m "chore(corebrief): record publish status $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+          fi
