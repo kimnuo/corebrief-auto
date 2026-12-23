@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T00:51:54.790272+00:00",
+  "updated_at": "2026-12-23T01:38:02.540361+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -31,13 +31,43 @@
       ],
       "selected_at": "2026-12-23T00:51:54.790272+00:00",
       "bundle": "output/20261223-0951-bundle.json"
+    },
+    {
+      "run_id": "20261223-1038",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+      "headline": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+      "url": "https://www.yna.co.kr/view/AKR20261222163500017",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261222163500017",
+        "guid:https://www.yna.co.kr/view/akr20261222163500017",
+        "title:국산ai반도체활용처넓힌다첫타자는금융권"
+      ],
+      "selected_at": "2026-12-23T01:38:02.540361+00:00",
+      "bundle": "output/20261223-1038-bundle.json"
+    },
+    {
+      "run_id": "20261223-1038",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "guid:108575558",
+        "title:housepassesaiexportcontrolbillssendingthemtotrumpamidnvidiascandalfallout"
+      ],
+      "selected_at": "2026-12-23T01:38:02.540361+00:00",
+      "bundle": "output/20261223-1038-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261223-0951",
-    "generated_at": "2026-12-23T00:51:54.790272+00:00",
-    "bundle": "output/20261223-0951-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261223006851072",
-    "gl_url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    "run_id": "20261223-1038",
+    "generated_at": "2026-12-23T01:38:02.540361+00:00",
+    "bundle": "output/20261223-1038-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261222163500017",
+    "gl_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
   }
 }

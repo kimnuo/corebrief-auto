@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261223-1038",
+  "generated_at": "2026-12-23T01:38:02.540361+00:00",
+  "generated_at_kst": "2026-12-23T10:38:02.540361+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "AI · 테크",
+    "headline": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+    "facts": [
+      "정부가 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 인공지능(AI) 반도체 도입 확대에 나선다.",
+      "과학기술정보통신부는 23일 한국지능정보사회진흥원(NIA) 서울사무소에서 국산 AI반도체 활용 생태계 조성을 위한 금융 분야 간담회를 개최했다고 밝혔다.",
+      "올해 국산 신경망처리장치(NPU)가 본격적인 양산 단계에 진입한 가운데 금융권과 국산 AI반도체 기업 간 협력이 투자를 넘어 실제 제품 도입으로 확대되고 있다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+    "article_url": "https://www.yna.co.kr/view/AKR20261222163500017",
+    "guid": "https://www.yna.co.kr/view/AKR20261222163500017",
+    "published_at": "2026-12-23T01:30:01+00:00",
+    "published_at_kst": "2026-12-23T10:30:01+09:00",
+    "card_image": "output/20261223-1038-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.23",
+      "category": "AI · 테크",
+      "kicker": "핵심 3줄 요약",
+      "headline": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+      "facts": [
+        "정부가 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 인공지능(AI) 반도체 도입 확대에 나선다.",
+        "과학기술정보통신부는 23일 한국지능정보사회진흥원(NIA) 서울사무소에서 국산 AI반도체 활용 생태계 조성을 위한 금융 분야 간담회를 개최했다고 밝혔다.",
+        "올해 국산 신경망처리장치(NPU)가 본격적인 양산 단계에 진입한 가운데 금융권과 국산 AI반도체 기업 간 협력이 투자를 넘어 실제 제품 도입으로 확대되고 있다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-23 10:30 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.23(수) 핵심 3줄\n\n국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권\n\n① 정부가 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 인공지능(AI) 반도체 도입 확대에 나선다.\n② 과학기술정보통신부는 23일 한국지능정보사회진흥원(NIA) 서울사무소에서 국산 AI반도체 활용 생태계 조성을 위한 금융 분야 간담회를 개최했다고 밝혔다.\n③ 올해 국산 신경망처리장치(NPU)가 본격적인 양산 단계에 진입한 가운데 금융권과 국산 AI반도체 기업 간 협력이 투자를 넘어 실제 제품 도입으로 확대되고 있다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-23 10:30 KST)\n원문: https://www.yna.co.kr/view/AKR20261222163500017\n제목: 국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261222163500017",
+      "guid:https://www.yna.co.kr/view/akr20261222163500017",
+      "title:국산ai반도체활용처넓힌다첫타자는금융권"
+    ],
+    "ai_polished": false,
+    "score": 59.47,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261223-1038-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "WORLD · POLICY",
+    "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "facts": [
+      "The House on Monday sent a package of export control proposals aimed at limiting China's access to advanced artificial intelligence chips to President Donald Trump's desk, as part of a bipartisan effort that gained momentum in the wake of a scandal involving Nvidia CEO Jensen Huang.",
+      "The House overwhelmingly approved the legislation by a vote of 331-0 on its last day in session for this Congress.",
+      "The Senate advanced the package unanimously on Sunday in one of the chamber's last acts of the 119th Congress."
+    ],
+    "source_name": "CNBC",
+    "article_title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "article_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "guid": "108575558",
+    "published_at": "2026-12-22T17:04:39+00:00",
+    "published_at_kst": "2026-12-23T02:04:39+09:00",
+    "card_image": "output/20261223-1038-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 23, 2026",
+      "category": "WORLD · POLICY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "facts": [
+        "The House on Monday sent a package of export control proposals aimed at limiting China's access to advanced artificial intelligence chips to President Donald Trump's desk, as part of a bipartisan effort that gained momentum in the wake of a scandal involving Nvidia CEO Jensen Huang.",
+        "The House overwhelmingly approved the legislation by a vote of 331-0 on its last day in session for this Congress.",
+        "The Senate advanced the package unanimously on Sunday in one of the chamber's last acts of the 119th Congress."
+      ],
+      "source": "Source: CNBC (Dec 23, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout\n\n• The House on Monday sent a package of export control…\n• The House overwhelmingly approved the legislation by a vote of…\n• The Senate advanced the package unanimously on Sunday in one…",
+    "reply": "Source: CNBC (Dec 23, 2026)\nArticle: https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "guid:108575558",
+      "title:housepassesaiexportcontrolbillssendingthemtotrumpamidnvidiascandalfallout"
+    ],
+    "ai_polished": false,
+    "score": 62.8,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
