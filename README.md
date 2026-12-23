@@ -88,7 +88,7 @@ Pickle의 GitHub 연결 앱 권한으로는 `.github/workflows/` 파일을 푸�
 | Secret | 필수 여부 | 설명 |
 |---|---|---|
 | `GEMINI_API_KEY` | 선택 | 있으면 Gemini로 헤드라인·3줄을 팩트 전용 프롬프트로 다듬음. 없어도 기본 RSS 추출로 완전 동작 |
-| `GEMINI_MODEL` (Variable) | 선택 | 기본 시도 순서 `gemini-2.5-flash` → `gemini-2.0-flash` |
+| `GEMINI_MODEL` (Variable) | 선택 | 기본 시도 순서 `gemini-3.5-flash-lite` → `gemini-3.6-flash` → `gemini-3.8-flash` |
 | `THREADS_USER_ID` | Threads 발행 시 | Threads Graph API user id |
 | `THREADS_ACCESS_TOKEN` | Threads 발행 시 | Threads 장기 액세스 토큰 (`threads_basic`, `threads_content_publish`) |
 | `PUBLIC_IMAGE_BASE_URL` | 선택 | 예: `https://raw.githubusercontent.com/kimnuo/corebrief-auto/main`. 비워 두면 `GITHUB_REPOSITORY`에서 자동 유추 (Threads·Instagram 공통) |

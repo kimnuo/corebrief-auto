@@ -822,7 +822,7 @@ def gemini_polish(item: Item, headline: str, facts: list[str], paragraphs: list[
     env_model = os.environ.get("GEMINI_MODEL", "").strip()
     if env_model:
         models.append(env_model)
-    for m in ("gemini-2.5-flash", "gemini-2.0-flash"):
+    for m in ("gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash"):
         if m not in models:
             models.append(m)
 
