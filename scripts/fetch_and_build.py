@@ -1005,7 +1005,8 @@ def prune_old_outputs(keep: int = KEEP_RUNS) -> list[str]:
         return removed
     for old in bundles[:-keep]:
         stem = old.name[: -len("-bundle.json")]
-        for p in (old, OUTPUT_DIR / f"{stem}-kr.png", OUTPUT_DIR / f"{stem}-gl.png"):
+        for p in (old, OUTPUT_DIR / f"{stem}-kr.png", OUTPUT_DIR / f"{stem}-gl.png",
+                  OUTPUT_DIR / f"{stem}-kr.jpg"):
             if p.exists():
                 try:
                     p.unlink()
@@ -1013,6 +1014,26 @@ def prune_old_outputs(keep: int = KEEP_RUNS) -> list[str]:
                 except OSError:
                     pass
     return removed
+
+
+def save_kr_card_jpeg(png_path: Path, quality: int = 92) -> str:
+    """Save a JPEG copy of the KR card next to the PNG (for the Instagram API).
+
+    Instagram Content Publishing is most reliable with JPEG. The PNG remains the
+    canonical card_image for Threads (never replaced); this just adds {stem}.jpg
+    in the same folder and returns its repo-relative path.
+    """
+    from PIL import Image
+
+    jpg_path = png_path.with_suffix(".jpg")
+    with Image.open(png_path) as im:
+        im.convert("RGB").save(jpg_path, "JPEG", quality=quality, optimize=True)
+    try:
+        rel = jpg_path.relative_to(BASE_DIR).as_posix()
+    except ValueError:
+        rel = jpg_path.name
+    print(f"[corebrief] saved JPEG copy {rel}")
+    return rel
 
 
 # ---------------------------------------------------------------------------
@@ -1068,6 +1089,9 @@ def build_side(
 
     render_card.render_card(cfg, BASE_DIR / card_rel)
 
+    # KR cards also get a JPEG copy for Instagram (PNG stays canonical for Threads)
+    card_jpg_rel = save_kr_card_jpeg(BASE_DIR / card_rel) if lang == "kr" else None
+
     section = {
         "platform": platform,
         "account": account,
@@ -1092,6 +1116,8 @@ def build_side(
         "score": round(item.score, 2),
         "publish": {publish_key: {"state": "pending"}},
     }
+    if card_jpg_rel:
+        section["card_image_jpg"] = card_jpg_rel
     return section
 
 

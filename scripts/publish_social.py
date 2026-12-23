@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Publish the latest CoreBrief bundle to Threads (@corebrief_kr) and X (@CoreBrief_gl).
+"""Publish the latest CoreBrief bundle to Threads (@corebrief_kr), Instagram (@corebrief_kr)
+and X (@CoreBrief_gl).
 
 Publishes ONLY when the required API secrets are present in environment variables;
 otherwise logs clearly and exits 0 so the workflow never fails before tokens are set.
@@ -8,6 +9,8 @@ Environment variables
 ---------------------
 Threads Graph API (KR):
     THREADS_USER_ID, THREADS_ACCESS_TOKEN, PUBLIC_IMAGE_BASE_URL
+Instagram API with Instagram Login (KR):
+    IG_USER_ID, IG_ACCESS_TOKEN, PUBLIC_IMAGE_BASE_URL
 X API v2 (Global):
     X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET
 
@@ -32,6 +35,9 @@ PUSH_LOG = OUTPUT_DIR / "publish-log.jsonl"
 
 THREADS_API = "https://graph.threads.net/v1.0"
 THREADS_CAPTION_LIMIT = 500
+INSTAGRAM_API = "https://graph.instagram.com/v21.0"
+INSTAGRAM_CAPTION_LIMIT = 2200
+INSTAGRAM_POLL_MAX_SECONDS = 60
 X_CAPTION_LIMIT = 280
 X_MEDIA_UPLOAD_URL = "https://upload.twitter.com/1.1/media/upload.json"
 X_TWEET_URL = "https://api.x.com/2/tweets"
@@ -226,6 +232,167 @@ def publish_threads(kr: dict) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# Instagram API with Instagram Login (@corebrief_kr)
+#   Base: https://graph.instagram.com/v21.0  (no Facebook Page link needed)
+#   Note: Instagram Content Publishing is most reliable with JPEG. fetch_and_build.py
+#   saves a JPEG copy of the KR card ({run_id}-kr.jpg) next to the PNG, and this
+#   publisher prefers it when present. Older bundles that only have the PNG fall
+#   back to the PNG URL; if the API rejects PNG the error message says so.
+# ---------------------------------------------------------------------------
+def _instagram_request(method: str, path: str, *, data: dict | None = None,
+                      params: dict | None = None, timeout: int = 30) -> dict:
+    import requests
+
+    url = f"{INSTAGRAM_API}/{path.lstrip('/')}"
+    try:
+        r = requests.request(method, url, data=data, params=params, timeout=timeout)
+    except Exception as exc:  # noqa: BLE001
+        raise RuntimeError(f"Instagram API request error: {exc}") from exc
+    if r.status_code >= 400:
+        raise RuntimeError(f"Instagram API HTTP {r.status_code}: {r.text[:600]}")
+    try:
+        return r.json()
+    except Exception:  # noqa: BLE001
+        return {"raw": r.text[:600]}
+
+
+def build_instagram_caption(kr: dict) -> str:
+    """Caption for Instagram: KR caption + blank line + source/reply text, capped at 2,200 chars."""
+    caption = (kr.get("caption") or "").strip()
+    reply = (kr.get("reply") or "").strip()
+    if reply:
+        caption = f"{caption}\n\n{reply}" if caption else reply
+    if len(caption) > INSTAGRAM_CAPTION_LIMIT:
+        caption = caption[: INSTAGRAM_CAPTION_LIMIT - 1] + "…"
+    return caption
+
+
+def resolve_instagram_image(kr: dict, image_base: str) -> tuple[str, str, bool]:
+    """Return (image_url, repo_relative_path, is_jpeg) for the Instagram post.
+
+    Prefers the JPEG copy (card_image_jpg, or a sibling .jpg of card_image) when it
+    exists locally — it is committed and pushed in workflow step 2 before publish runs.
+    Falls back to card_image (PNG) for older bundles.
+    """
+    base_rel = (kr.get("card_image") or "").lstrip("/")
+    jpg_rel = (kr.get("card_image_jpg") or "").lstrip("/")
+    if not jpg_rel and base_rel:
+        jpg_rel = Path(base_rel).with_suffix(".jpg").as_posix()
+    if jpg_rel and (BASE_DIR / jpg_rel).exists():
+        return f"{image_base}/{jpg_rel}", jpg_rel, True
+    if not base_rel:
+        raise RuntimeError("bundle has no card_image for Instagram")
+    is_jpeg = base_rel.lower().endswith((".jpg", ".jpeg"))
+    return f"{image_base}/{base_rel}", base_rel, is_jpeg
+
+
+def publish_instagram(kr: dict) -> dict:
+    user_id = os.environ.get("IG_USER_ID", "").strip()
+    token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    image_base = os.environ.get("PUBLIC_IMAGE_BASE_URL", "").strip().rstrip("/")
+
+    missing = []
+    if not user_id:
+        missing.append("IG_USER_ID")
+    if not token:
+        missing.append("IG_ACCESS_TOKEN")
+    if not image_base:
+        repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+        if repo:
+            image_base = f"https://raw.githubusercontent.com/{repo}/main"
+        else:
+            missing.append("PUBLIC_IMAGE_BASE_URL")
+    if missing:
+        return {"state": "skipped", "reason": "missing " + ", ".join(missing), "checked_at": now_iso()}
+
+    caption = build_instagram_caption(kr)
+    image_url, image_rel, is_jpeg = resolve_instagram_image(kr, image_base)
+
+    try:
+        # 1) Create media container
+        created = _instagram_request(
+            "POST", f"{user_id}/media",
+            data={
+                "image_url": image_url,
+                "caption": caption,
+                "access_token": token,
+            },
+        )
+        creation_id = created.get("id")
+        if not creation_id:
+            raise RuntimeError(f"Instagram container creation returned no id: {created}")
+
+        # 2) Wait for the container to finish processing (max 60s)
+        status_code = None
+        status_detail = None
+        deadline = time.monotonic() + INSTAGRAM_POLL_MAX_SECONDS
+        while True:
+            st = _instagram_request(
+                "GET", str(creation_id),
+                params={"fields": "status_code,status", "access_token": token},
+            )
+            status_code = st.get("status_code")
+            status_detail = st.get("status")
+            if status_code == "FINISHED":
+                break
+            if status_code in ("ERROR", "EXPIRED"):
+                raise RuntimeError(f"Instagram container status {status_code}: {status_detail or ''}")
+            if time.monotonic() >= deadline:
+                break
+            time.sleep(3)
+        log(f"instagram media container {creation_id} status_code={status_code}")
+        if status_code != "FINISHED":
+            raise RuntimeError(
+                f"Instagram container not ready within {INSTAGRAM_POLL_MAX_SECONDS}s: "
+                f"status_code={status_code} status={status_detail!r}"
+            )
+
+        # 3) Publish the container
+        published = _instagram_request(
+            "POST", f"{user_id}/media_publish",
+            data={"creation_id": str(creation_id), "access_token": token},
+        )
+        media_id = published.get("id")
+        if not media_id:
+            raise RuntimeError(f"Instagram publish returned no id: {published}")
+
+        # 4) Fetch permalink (best effort)
+        permalink = None
+        try:
+            info = _instagram_request(
+                "GET", str(media_id),
+                params={"fields": "permalink", "access_token": token},
+            )
+            permalink = info.get("permalink")
+        except Exception:  # noqa: BLE001
+            pass
+    except RuntimeError as exc:
+        if not is_jpeg:
+            jpg_rel = Path(image_rel).with_suffix(".jpg").as_posix()
+            raise RuntimeError(
+                f"{exc} (hint: Instagram Content Publishing은 JPEG만 지원할 수 있습니다 — "
+                f"image_url={image_url}, JPEG 사본 {jpg_rel} 가 있는지/커밋되었는지 확인)"
+            ) from exc
+        raise
+
+    result = {
+        "state": "published",
+        "media_id": str(media_id),
+        "creation_id": str(creation_id),
+        "permalink": permalink,
+        "image_url": image_url,
+        "image_format": "jpg" if is_jpeg else "png",
+        "caption_chars": len(caption),
+        "published_at": now_iso(),
+    }
+    if not permalink:
+        result["permalink_note"] = "permalink 조회 실패 (게시 자체는 성공)"
+    if not is_jpeg:
+        result["image_note"] = "PNG URL로 게시됨 — 실패 시 JPEG 필요 (fetch_and_build.py가 .jpg 생성)"
+    return result
+
+
+# ---------------------------------------------------------------------------
 # X API v2 (@CoreBrief_gl)  — OAuth 1.0a user context
 # ---------------------------------------------------------------------------
 def publish_x(gl: dict) -> dict:
@@ -337,6 +504,10 @@ def main() -> int:
             print("----- reply -----")
             print(sec.get("reply"))
             print("-------------------")
+        if bundle.get("kr"):
+            ig_caption = build_instagram_caption(bundle["kr"])
+            log(f"instagram DRY-RUN — image={bundle['kr'].get('card_image')} "
+                f"caption_chars={len(ig_caption)} (caption+reply, limit {INSTAGRAM_CAPTION_LIMIT})")
         return 0
 
     errors = 0
@@ -361,6 +532,25 @@ def main() -> int:
                 + (f" — {res.get('reason') or res.get('error') or res.get('permalink') or ''}"))
     else:
         log("threads (@corebrief_kr): bundle has no 'kr' section — skip")
+
+    # ---- Instagram (KR) ----
+    if kr:
+        cur = (kr.get("publish") or {}).get("instagram") or {}
+        if cur.get("state") == "published":
+            log(f"instagram (@corebrief_kr): already published (media_id={cur.get('media_id')}) — skip")
+            results["instagram"] = cur
+        else:
+            try:
+                res = publish_instagram(kr)
+            except Exception as exc:  # noqa: BLE001
+                errors += 1
+                res = {"state": "error", "error": str(exc), "failed_at": now_iso()}
+            kr.setdefault("publish", {})["instagram"] = res
+            results["instagram"] = res
+            log(f"instagram (@corebrief_kr): {res.get('state')}"
+                + (f" — {res.get('reason') or res.get('error') or res.get('permalink') or ''}"))
+    else:
+        log("instagram (@corebrief_kr): bundle has no 'kr' section — skip")
 
     # ---- X (GL) ----
     gl = bundle.get("gl")
