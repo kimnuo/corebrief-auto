@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "run_id": "20261223-0951",
+  "generated_at": "2026-12-23T00:51:54.790272+00:00",
+  "generated_at_kst": "2026-12-23T09:51:54.790272+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "AI · 테크",
+    "headline": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+    "facts": [
+      "임수정 특파원 정주호 기자 = 중국의 첨단 인공지능(AI) 기술 접근을 제한하기 위한 수출통제 강화 법안이 미국 의회를 통과하면서 22일(현지시간) 뉴욕증시에서 반도체 관련주가 동반 급락했다.",
+      "이날 필라델피아 반도체지수는 전장보다 462.99포인트(4.57%) 떨어진 9,662.63에 거래를 마쳤다.",
+      "이 지수는 장중 6.23% 하락한 9,494.75까지 밀리기도 했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261223006851072",
+    "guid": "https://www.yna.co.kr/view/AKR20261223006851072",
+    "published_at": "2026-12-22T23:17:00+00:00",
+    "published_at_kst": "2026-12-23T08:17:00+09:00",
+    "card_image": "output/20261223-0951-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.23",
+      "category": "AI · 테크",
+      "kicker": "핵심 3줄 요약",
+      "headline": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+      "facts": [
+        "임수정 특파원 정주호 기자 = 중국의 첨단 인공지능(AI) 기술 접근을 제한하기 위한 수출통제 강화 법안이 미국 의회를 통과하면서 22일(현지시간) 뉴욕증시에서 반도체 관련주가 동반 급락했다.",
+        "이날 필라델피아 반도체지수는 전장보다 462.99포인트(4.57%) 떨어진 9,662.63에 거래를 마쳤다.",
+        "이 지수는 장중 6.23% 하락한 9,494.75까지 밀리기도 했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-23 08:17 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.23(수) 핵심 3줄\n\n美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)\n\n① 임수정 특파원 정주호 기자 = 중국의 첨단 인공지능(AI) 기술 접근을 제한하기 위한 수출통제 강화 법안이 미국 의회를 통과하면서 22일(현지시간) 뉴욕증시에서 반도체 관련주가 동반 급락했다.\n② 이날 필라델피아 반도체지수는 전장보다 462.99포인트(4.57%) 떨어진 9,662.63에 거래를 마쳤다.\n③ 이 지수는 장중 6.23% 하락한 9,494.75까지 밀리기도 했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-23 08:17 KST)\n원문: https://www.yna.co.kr/view/AKR20261223006851072\n제목: 美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261223006851072",
+      "guid:https://www.yna.co.kr/view/akr20261223006851072",
+      "title:수출통제강화에기술주휘청반도체지수장중6대종합"
+    ],
+    "ai_polished": false,
+    "score": 53.35,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    }
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "WORLD · POLICY",
+    "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "facts": [
+      "Trump's comments come less than two weeks before the end of the current Congress and after both chambers have left Washington for the year, raising the possibility that the president could effectively kill the legislation without issuing a formal veto.",
+      "The House passed the Export Controls Modernization Act 331-0 Monday after the Senate approved it unanimously on Sunday.",
+      "The bill also aims to make it harder for China to access advanced AI chips through overseas data centers and push U.S. allies to tighten restrictions on exports of chipmaking equipment."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "article_url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "guid": "108576503",
+    "published_at": "2026-12-22T22:38:03+00:00",
+    "published_at_kst": "2026-12-23T07:38:03+09:00",
+    "card_image": "output/20261223-0951-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 23, 2026",
+      "category": "WORLD · POLICY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "facts": [
+        "Trump's comments come less than two weeks before the end of the current Congress and after both chambers have left Washington for the year, raising the possibility that the president could effectively kill the legislation without issuing a formal veto.",
+        "The House passed the Export Controls Modernization Act 331-0 Monday after the Senate approved it unanimously on Sunday.",
+        "The bill also aims to make it harder for China to access advanced AI chips through overseas data centers and push U.S. allies to tighten restrictions on exports of chipmaking equipment."
+      ],
+      "source": "Source: CNBC (Dec 23, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Trump leaves open whether he’ll sign AI chip export control bill\n\n• Trump's comments come less than two weeks before the end of the…\n• The House passed the Export Controls Modernization Act 331-0 Monday…\n• The bill also aims to make it harder for China to access advanced AI…",
+    "reply": "Source: CNBC (Dec 23, 2026)\nArticle: https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "guid:108576503",
+      "title:trumpleavesopenwhetherhellsignaichipexportcontrolbill"
+    ],
+    "ai_polished": false,
+    "score": 66.57,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

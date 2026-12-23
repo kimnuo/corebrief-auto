@@ -1,5 +1,43 @@
 {
   "version": 1,
-  "updated_at": null,
-  "posted": []
+  "updated_at": "2026-12-23T00:51:54.790272+00:00",
+  "posted": [
+    {
+      "run_id": "20261223-0951",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+      "headline": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261223006851072",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261223006851072",
+        "guid:https://www.yna.co.kr/view/akr20261223006851072",
+        "title:수출통제강화에기술주휘청반도체지수장중6대종합"
+      ],
+      "selected_at": "2026-12-23T00:51:54.790272+00:00",
+      "bundle": "output/20261223-0951-bundle.json"
+    },
+    {
+      "run_id": "20261223-0951",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "guid:108576503",
+        "title:trumpleavesopenwhetherhellsignaichipexportcontrolbill"
+      ],
+      "selected_at": "2026-12-23T00:51:54.790272+00:00",
+      "bundle": "output/20261223-0951-bundle.json"
+    }
+  ],
+  "last_run": {
+    "run_id": "20261223-0951",
+    "generated_at": "2026-12-23T00:51:54.790272+00:00",
+    "bundle": "output/20261223-0951-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261223006851072",
+    "gl_url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  }
 }
