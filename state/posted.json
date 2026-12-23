@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T04:01:40.923832+00:00",
+  "updated_at": "2026-12-23T07:23:07.305618+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -91,13 +91,43 @@
       ],
       "selected_at": "2026-12-23T04:01:40.923832+00:00",
       "bundle": "output/20261223-1301-bundle.json"
+    },
+    {
+      "run_id": "20261223-1623",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "한은 \"AI 투자 불확실성·취약차주 부실 위험…금융안정 유의\"",
+      "headline": "한국은행, AI 투자 불확실성과 취약부문 부실 위험에 유의 당부",
+      "url": "https://www.yna.co.kr/view/AKR20261223047500002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261223047500002",
+        "guid:https://www.yna.co.kr/view/akr20261223047500002",
+        "title:한은ai투자불확실성취약차주부실위험금융안정유의"
+      ],
+      "selected_at": "2026-12-23T07:23:07.305618+00:00",
+      "bundle": "output/20261223-1623-bundle.json"
+    },
+    {
+      "run_id": "20261223-1623",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "headline": "Chip Stocks Fall Following U.S. House Passage of AI Export Controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+        "guid:108575934",
+        "title:chipstocksfallafterhousepassesbilltighteningaiexportcontrols"
+      ],
+      "selected_at": "2026-12-23T07:23:07.305618+00:00",
+      "bundle": "output/20261223-1623-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261223-1301",
-    "generated_at": "2026-12-23T04:01:40.923832+00:00",
-    "bundle": "output/20261223-1301-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261223082400083",
-    "gl_url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
+    "run_id": "20261223-1623",
+    "generated_at": "2026-12-23T07:23:07.305618+00:00",
+    "bundle": "output/20261223-1623-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261223047500002",
+    "gl_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
   }
 }
