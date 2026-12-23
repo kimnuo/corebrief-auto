@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:32:29.401712+00:00",
+  "updated_at": "2026-12-23T17:48:37.101144+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -151,13 +151,43 @@
       ],
       "selected_at": "2026-12-23T09:32:29.401712+00:00",
       "bundle": "output/20261223-1832-bundle.json"
+    },
+    {
+      "run_id": "20261224-0248",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+      "headline": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+      "url": "https://www.yna.co.kr/view/AKR20261223171400009",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261223171400009",
+        "guid:https://www.yna.co.kr/view/akr20261223171400009",
+        "title:트럼프대중반도체수출통제법대규모무역전쟁촉발할것"
+      ],
+      "selected_at": "2026-12-23T17:48:37.101144+00:00",
+      "bundle": "output/20261224-0248-bundle.json"
+    },
+    {
+      "run_id": "20261224-0248",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "headline": "Trump Warns AI Chip Export Curbs Risk Trade War",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+        "guid:108576670",
+        "title:trumpreportedlywarnsaichipexportcurbsrisklargescaletradewar"
+      ],
+      "selected_at": "2026-12-23T17:48:37.101144+00:00",
+      "bundle": "output/20261224-0248-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261223-1832",
-    "generated_at": "2026-12-23T09:32:29.401712+00:00",
-    "bundle": "output/20261223-1832-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261223141900008",
-    "gl_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+    "run_id": "20261224-0248",
+    "generated_at": "2026-12-23T17:48:37.101144+00:00",
+    "bundle": "output/20261224-0248-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261223171400009",
+    "gl_url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
   }
 }

@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261224-0248",
+  "generated_at": "2026-12-23T17:48:37.101144+00:00",
+  "generated_at_kst": "2026-12-24T02:48:37.101144+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+    "facts": [
+      "도널드 트럼프 미국 대통령이 대중(對中) 반도체 수출 통제 강화법이 시행된다면 대규모 무역 전쟁을 촉발할 것이라며 부정적 입장을 표명했다고 월스트리트저널(WSJ)이 23일(현지시간) 보도했다.",
+      "트럼프 대통령은 이날 새벽 WSJ에 문자 메시지를 보내 \"반도체 시장이 추락하고 있다\"며 이 법안이 \"대규모 무역 전쟁을 촉발할 가능성이 크고, 그보다 더 심각한 결과를 낳을 것\"이라고 말했다.",
+      "그러면서 \"그 외 모든 것은 중국에 판매해야 한다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+    "article_url": "https://www.yna.co.kr/view/AKR20261223171400009",
+    "guid": "https://www.yna.co.kr/view/AKR20261223171400009",
+    "published_at": "2026-12-23T10:25:07+00:00",
+    "published_at_kst": "2026-12-23T19:25:07+09:00",
+    "card_image": "output/20261224-0248-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.24",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+      "facts": [
+        "도널드 트럼프 미국 대통령이 대중(對中) 반도체 수출 통제 강화법이 시행된다면 대규모 무역 전쟁을 촉발할 것이라며 부정적 입장을 표명했다고 월스트리트저널(WSJ)이 23일(현지시간) 보도했다.",
+        "트럼프 대통령은 이날 새벽 WSJ에 문자 메시지를 보내 \"반도체 시장이 추락하고 있다\"며 이 법안이 \"대규모 무역 전쟁을 촉발할 가능성이 크고, 그보다 더 심각한 결과를 낳을 것\"이라고 말했다.",
+        "그러면서 \"그 외 모든 것은 중국에 판매해야 한다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-23 19:25 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.24(목) 핵심 3줄\n\n트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"\n\n① 도널드 트럼프 미국 대통령이 대중(對中) 반도체 수출 통제 강화법이 시행된다면 대규모 무역 전쟁을 촉발할 것이라며 부정적 입장을 표명했다고 월스트리트저널(WSJ)이 23일(현지시간) 보도했다.\n② 트럼프 대통령은 이날 새벽 WSJ에 문자 메시지를 보내 \"반도체 시장이 추락하고 있다\"며 이 법안이 \"대규모 무역 전쟁을 촉발할 가능성이 크고, 그보다 더 심각한 결과를 낳을 것\"이라고 말했다.\n③ 그러면서 \"그 외 모든 것은 중국에 판매해야 한다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-23 19:25 KST)\n원문: https://www.yna.co.kr/view/AKR20261223171400009\n제목: 트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261223171400009",
+      "guid:https://www.yna.co.kr/view/akr20261223171400009",
+      "title:트럼프대중반도체수출통제법대규모무역전쟁촉발할것"
+    ],
+    "ai_polished": false,
+    "score": 52.98,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261224-0248-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Trump Warns AI Chip Export Curbs Risk Trade War",
+    "facts": [
+      "President Donald Trump warned that new U.S. legislation restricting advanced AI chip exports to China could spark a large-scale trade war.",
+      "Congress voted to step up export controls on semiconductors and related equipment to slow China's AI chip development.",
+      "China is reportedly weighing new rare earth export restrictions in retaliation for the new U.S. chip curbs."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+    "article_url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+    "guid": "108576670",
+    "published_at": "2026-12-23T11:06:44+00:00",
+    "published_at_kst": "2026-12-23T20:06:44+09:00",
+    "card_image": "output/20261224-0248-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 24, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Trump Warns AI Chip Export Curbs Risk Trade War",
+      "facts": [
+        "President Donald Trump warned that new U.S. legislation restricting advanced AI chip exports to China could spark a large-scale trade war.",
+        "Congress voted to step up export controls on semiconductors and related equipment to slow China's AI chip development.",
+        "China is reportedly weighing new rare earth export restrictions in retaliation for the new U.S. chip curbs."
+      ],
+      "source": "Source: CNBC (Dec 23, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Trump Warns AI Chip Export Curbs Risk Trade War\n\n• President Donald Trump warned that new U.S. legislation restricting advanced…\n• Congress voted to step up export controls on semiconductors and related…\n• China is reportedly weighing new rare earth export restrictions in…",
+    "reply": "Source: CNBC (Dec 23, 2026)\nArticle: https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "guid:108576670",
+      "title:trumpreportedlywarnsaichipexportcurbsrisklargescaletradewar"
+    ],
+    "ai_polished": true,
+    "score": 70.9,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
