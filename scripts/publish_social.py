@@ -9,8 +9,11 @@ Environment variables
 ---------------------
 Threads Graph API (KR):
     THREADS_USER_ID, THREADS_ACCESS_TOKEN, PUBLIC_IMAGE_BASE_URL
-Instagram API with Instagram Login (KR):
-    IG_USER_ID, IG_ACCESS_TOKEN, PUBLIC_IMAGE_BASE_URL
+Instagram publishing (KR):
+    IG_USER_ID, IG_ACCESS_TOKEN, PUBLIC_IMAGE_BASE_URL, (optional) IG_API_BASE
+    API host is picked automatically from the token prefix: EAA… →
+    https://graph.facebook.com/v21.0, otherwise https://graph.instagram.com/v21.0.
+    IG_API_BASE overrides the automatic choice when explicitly set.
 X API v2 (Global):
     X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET
 
@@ -28,6 +31,7 @@ import os
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urlsplit
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = BASE_DIR / "output"
@@ -36,6 +40,7 @@ PUSH_LOG = OUTPUT_DIR / "publish-log.jsonl"
 THREADS_API = "https://graph.threads.net/v1.0"
 THREADS_CAPTION_LIMIT = 500
 INSTAGRAM_API = "https://graph.instagram.com/v21.0"
+INSTAGRAM_API_FACEBOOK = "https://graph.facebook.com/v21.0"
 INSTAGRAM_CAPTION_LIMIT = 2200
 INSTAGRAM_POLL_MAX_SECONDS = 60
 X_CAPTION_LIMIT = 280
@@ -232,18 +237,37 @@ def publish_threads(kr: dict) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Instagram API with Instagram Login (@corebrief_kr)
-#   Base: https://graph.instagram.com/v21.0  (no Facebook Page link needed)
+# Instagram publishing (@corebrief_kr)
+#   Base: token prefix decides the host (both v21.0):
+#     EAA…  → https://graph.facebook.com/v21.0   (Facebook Graph API, Page-linked app)
+#     else  → https://graph.instagram.com/v21.0 (Instagram API with Instagram Login)
+#   IG_API_BASE env var, if set, always wins.
 #   Note: Instagram Content Publishing is most reliable with JPEG. fetch_and_build.py
 #   saves a JPEG copy of the KR card ({run_id}-kr.jpg) next to the PNG, and this
 #   publisher prefers it when present. Older bundles that only have the PNG fall
 #   back to the PNG URL; if the API rejects PNG the error message says so.
 # ---------------------------------------------------------------------------
+def resolve_instagram_api_base(token: str) -> str:
+    """Pick the Instagram Graph API base URL without ever echoing the token."""
+    explicit = os.environ.get("IG_API_BASE", "").strip().rstrip("/")
+    if explicit:
+        return explicit
+    if token.startswith("EAA"):
+        return INSTAGRAM_API_FACEBOOK
+    return INSTAGRAM_API
+
+
+def _instagram_api_host(api_base: str) -> str:
+    return urlsplit(api_base).netloc or api_base
+
+
 def _instagram_request(method: str, path: str, *, data: dict | None = None,
-                      params: dict | None = None, timeout: int = 30) -> dict:
+                      params: dict | None = None, timeout: int = 30,
+                      api_base: str | None = None) -> dict:
     import requests
 
-    url = f"{INSTAGRAM_API}/{path.lstrip('/')}"
+    base = (api_base or INSTAGRAM_API).rstrip("/")
+    url = f"{base}/{path.lstrip('/')}"
     try:
         r = requests.request(method, url, data=data, params=params, timeout=timeout)
     except Exception as exc:  # noqa: BLE001
@@ -305,6 +329,17 @@ def publish_instagram(kr: dict) -> dict:
     if missing:
         return {"state": "skipped", "reason": "missing " + ", ".join(missing), "checked_at": now_iso()}
 
+    api_base = resolve_instagram_api_base(token)
+    api_host = _instagram_api_host(api_base)
+    # Never log the token value — only the host and which rule picked it.
+    if os.environ.get("IG_API_BASE", "").strip():
+        host_source = "IG_API_BASE"
+    elif token.startswith("EAA"):
+        host_source = "token_prefix=EAA"
+    else:
+        host_source = "token_prefix=other"
+    log(f"instagram api_host={api_host} ({host_source})")
+
     caption = build_instagram_caption(kr)
     image_url, image_rel, is_jpeg = resolve_instagram_image(kr, image_base)
 
@@ -317,6 +352,7 @@ def publish_instagram(kr: dict) -> dict:
                 "caption": caption,
                 "access_token": token,
             },
+            api_base=api_base,
         )
         creation_id = created.get("id")
         if not creation_id:
@@ -330,6 +366,7 @@ def publish_instagram(kr: dict) -> dict:
             st = _instagram_request(
                 "GET", str(creation_id),
                 params={"fields": "status_code,status", "access_token": token},
+                api_base=api_base,
             )
             status_code = st.get("status_code")
             status_detail = st.get("status")
@@ -351,6 +388,7 @@ def publish_instagram(kr: dict) -> dict:
         published = _instagram_request(
             "POST", f"{user_id}/media_publish",
             data={"creation_id": str(creation_id), "access_token": token},
+            api_base=api_base,
         )
         media_id = published.get("id")
         if not media_id:
@@ -362,6 +400,7 @@ def publish_instagram(kr: dict) -> dict:
             info = _instagram_request(
                 "GET", str(media_id),
                 params={"fields": "permalink", "access_token": token},
+                api_base=api_base,
             )
             permalink = info.get("permalink")
         except Exception:  # noqa: BLE001
@@ -381,6 +420,7 @@ def publish_instagram(kr: dict) -> dict:
         "creation_id": str(creation_id),
         "permalink": permalink,
         "image_url": image_url,
+        "api_host": api_host,
         "image_format": "jpg" if is_jpeg else "png",
         "caption_chars": len(caption),
         "published_at": now_iso(),
@@ -506,8 +546,11 @@ def main() -> int:
             print("-------------------")
         if bundle.get("kr"):
             ig_caption = build_instagram_caption(bundle["kr"])
+            ig_token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+            ig_api_base = resolve_instagram_api_base(ig_token)
             log(f"instagram DRY-RUN — image={bundle['kr'].get('card_image')} "
-                f"caption_chars={len(ig_caption)} (caption+reply, limit {INSTAGRAM_CAPTION_LIMIT})")
+                f"caption_chars={len(ig_caption)} (caption+reply, limit {INSTAGRAM_CAPTION_LIMIT}) "
+                f"api_host={_instagram_api_host(ig_api_base)}")
         return 0
 
     errors = 0
