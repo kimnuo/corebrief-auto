@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261223-1301",
+  "generated_at": "2026-12-23T04:01:40.923832+00:00",
+  "generated_at_kst": "2026-12-23T13:01:40.923832+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "AI · 테크",
+    "headline": "중국, AI 및 반도체 등 국가 중대사업 민영기업 참여 확대",
+    "facts": [
+      "중국 국가발전개혁위원회는 민영기업의 국가사업 참여 확대를 위한 제도를 발표했다.",
+      "민영기업은 AI, 반도체, 항공우주 등 첨단산업 분야의 국가 중대사업을 직접 기획하고 제안할 수 있게 된다.",
+      "철도, 도로, 공항, 원자력발전 등 대형 기반시설 사업에도 민영기업의 참여가 확대된다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "中, AI·반도체 등 국가 중대사업에 민영기업 참여 확대",
+    "article_url": "https://www.yna.co.kr/view/AKR20261223082400083",
+    "guid": "https://www.yna.co.kr/view/AKR20261223082400083",
+    "published_at": "2026-12-23T02:47:34+00:00",
+    "published_at_kst": "2026-12-23T11:47:34+09:00",
+    "card_image": "output/20261223-1301-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.23",
+      "category": "AI · 테크",
+      "kicker": "핵심 3줄 요약",
+      "headline": "중국, AI 및 반도체 등 국가 중대사업 민영기업 참여 확대",
+      "facts": [
+        "중국 국가발전개혁위원회는 민영기업의 국가사업 참여 확대를 위한 제도를 발표했다.",
+        "민영기업은 AI, 반도체, 항공우주 등 첨단산업 분야의 국가 중대사업을 직접 기획하고 제안할 수 있게 된다.",
+        "철도, 도로, 공항, 원자력발전 등 대형 기반시설 사업에도 민영기업의 참여가 확대된다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-23 11:47 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.23(수) 핵심 3줄\n\n중국, AI 및 반도체 등 국가 중대사업 민영기업 참여 확대\n\n① 중국 국가발전개혁위원회는 민영기업의 국가사업 참여 확대를 위한 제도를 발표했다.\n② 민영기업은 AI, 반도체, 항공우주 등 첨단산업 분야의 국가 중대사업을 직접 기획하고 제안할 수 있게 된다.\n③ 철도, 도로, 공항, 원자력발전 등 대형 기반시설 사업에도 민영기업의 참여가 확대된다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-23 11:47 KST)\n원문: https://www.yna.co.kr/view/AKR20261223082400083\n제목: 中, AI·반도체 등 국가 중대사업에 민영기업 참여 확대\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261223082400083",
+      "guid:https://www.yna.co.kr/view/akr20261223082400083",
+      "title:ai반도체등국가중대사업에민영기업참여확대"
+    ],
+    "ai_polished": true,
+    "score": 55.4,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261223-1301-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Congress Passes Export Controls Modernization Act",
+    "facts": [
+      "Congress passed the Export Controls Modernization Act of 2026 to tighten chip export controls.",
+      "Presidents Donald Trump and Xi Jinping met in Busan, South Korea, on Oct. 30, 2025, to agree to a trade truce.",
+      "The legislation could affect China's technology sector in market access, advanced computing, and semiconductor manufacturing capabilities."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+    "article_url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+    "guid": "108576223",
+    "published_at": "2026-12-22T19:14:27+00:00",
+    "published_at_kst": "2026-12-23T04:14:27+09:00",
+    "card_image": "output/20261223-1301-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 23, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Congress Passes Export Controls Modernization Act",
+      "facts": [
+        "Congress passed the Export Controls Modernization Act of 2026 to tighten chip export controls.",
+        "Presidents Donald Trump and Xi Jinping met in Busan, South Korea, on Oct. 30, 2025, to agree to a trade truce.",
+        "The legislation could affect China's technology sector in market access, advanced computing, and semiconductor manufacturing capabilities."
+      ],
+      "source": "Source: CNBC (Dec 23, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Congress Passes Export Controls Modernization Act\n\n• Congress passed the Export Controls Modernization Act of 2026 to tighten…\n• Presidents Donald Trump and Xi Jinping met in Busan, South Korea, on Oct…\n• The legislation could affect China's technology sector in market access…",
+    "reply": "Source: CNBC (Dec 23, 2026)\nArticle: https://www.cnbc.com/2026/12/22/chip-export-controls-china.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "guid:108576223",
+      "title:opedtheaichipexportsbillthreatmostlikelytotriggerchineseretaliation"
+    ],
+    "ai_polished": true,
+    "score": 59.48,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

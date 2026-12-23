@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:38:02.540361+00:00",
+  "updated_at": "2026-12-23T04:01:40.923832+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -61,13 +61,43 @@
       ],
       "selected_at": "2026-12-23T01:38:02.540361+00:00",
       "bundle": "output/20261223-1038-bundle.json"
+    },
+    {
+      "run_id": "20261223-1301",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "中, AI·반도체 등 국가 중대사업에 민영기업 참여 확대",
+      "headline": "중국, AI 및 반도체 등 국가 중대사업 민영기업 참여 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261223082400083",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261223082400083",
+        "guid:https://www.yna.co.kr/view/akr20261223082400083",
+        "title:ai반도체등국가중대사업에민영기업참여확대"
+      ],
+      "selected_at": "2026-12-23T04:01:40.923832+00:00",
+      "bundle": "output/20261223-1301-bundle.json"
+    },
+    {
+      "run_id": "20261223-1301",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+      "headline": "Congress Passes Export Controls Modernization Act",
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/22/chip-export-controls-china.html",
+        "guid:108576223",
+        "title:opedtheaichipexportsbillthreatmostlikelytotriggerchineseretaliation"
+      ],
+      "selected_at": "2026-12-23T04:01:40.923832+00:00",
+      "bundle": "output/20261223-1301-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261223-1038",
-    "generated_at": "2026-12-23T01:38:02.540361+00:00",
-    "bundle": "output/20261223-1038-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261222163500017",
-    "gl_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    "run_id": "20261223-1301",
+    "generated_at": "2026-12-23T04:01:40.923832+00:00",
+    "bundle": "output/20261223-1301-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261223082400083",
+    "gl_url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
   }
 }
