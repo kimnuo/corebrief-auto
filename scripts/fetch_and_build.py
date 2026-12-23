@@ -274,8 +274,10 @@ _LEAD_BRACKET = re.compile(
 _LEAD_PAREN = re.compile(r"^\((?:종합|속보|상보|1보|2보|3보|확대|정정)\)\s*")
 # 국문 기사 바이라인: "이상서 기자 =", "임수정 특파원 정주호 기자 =", "홍길동 선임기자 =" 등
 # (원 기자명·특파원·선임기자 등 직함이 여러 명분 반복된 뒤 '=' 기호가 오는 형태)
+# 중첩 수량자 없이 선형 시간으로 매칭한다 (기존 (?:...)* 형태는 '='가 없는 긴 문장에서
+# 지수적 백트래킹으로 멈추는 문제가 있었음). 반복 횟수도 6명으로 제한.
 _KR_BYLINE = re.compile(
-    r"^\s*(?:(?:[가-힣]{2,4}\s*[·,/]?\s*)*[가-힣]{2,4}\s*(?:[가-힣]{0,2})(?:기자|특파원|통신원)\s*[·,/]?\s*)+"
+    r"^\s*(?:[가-힣]{2,4}\s*(?:(?:선임|수석|전문|책임|객원)\s*){0,2}(?:기자|특파원|통신원)\s*[·,/]?\s*){1,6}"
     r"[=＝]\s*"
 )
 
@@ -299,7 +301,8 @@ def clean_description(raw: str, lang: str) -> str:
     t = html.unescape(html.unescape(raw or "")).strip()
     if lang == "kr":
         t = re.sub(r"^\([^)]{1,14}\)\s*", "", t)            # (서울=연합뉴스)
-        t = _KR_BYLINE.sub("", t)                           # 이상서 기자 = / 임수정 특파원 정주호 기자 =
+        if "=" in t[:80] or "＝" in t[:80]:
+            t = _KR_BYLINE.sub("", t)                       # 이상서 기자 = / 임수정 특파원 정주호 기자 =
     t = re.sub(r"\s+", " ", t).strip()
     return t
 
@@ -572,7 +575,8 @@ def _clean_source_sentence(s: str, lang: str) -> str:
     if lang == "kr":
         # article paragraphs often start with "(세종=연합뉴스) 홍길동 기자 = "
         s = re.sub(r"^\([^)]{1,14}\)\s*", "", s)
-        s = _KR_BYLINE.sub("", s)
+        if "=" in s[:80] or "＝" in s[:80]:
+            s = _KR_BYLINE.sub("", s)
     return s.strip()
 
 
