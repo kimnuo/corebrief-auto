@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261224-2345",
+  "generated_at": "2026-12-24T14:45:09.114980+00:00",
+  "generated_at_kst": "2026-12-24T23:45:09.114980+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "산업 · 기업",
+    "headline": "삼성전자와 SK하이닉스, 트럼프 반도체 수출통제 유보 속 상승 마감",
+    "facts": [
+      "도널드 트럼프 미국 대통령이 대중 반도체 수출통제 강화법안 서명을 유보했다.",
+      "삼성전자는 전장보다 1.60% 오른 18만3천700원에 장을 마쳤다.",
+      "SK하이닉스는 전장보다 0.08% 오른 117만8천원에 거래를 마쳤다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261224035951008",
+    "guid": "https://www.yna.co.kr/view/AKR20261224035951008",
+    "published_at": "2026-12-24T07:16:57+00:00",
+    "published_at_kst": "2026-12-24T16:16:57+09:00",
+    "card_image": "output/20261224-2345-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.24",
+      "category": "산업 · 기업",
+      "kicker": "핵심 3줄 요약",
+      "headline": "삼성전자와 SK하이닉스, 트럼프 반도체 수출통제 유보 속 상승 마감",
+      "facts": [
+        "도널드 트럼프 미국 대통령이 대중 반도체 수출통제 강화법안 서명을 유보했다.",
+        "삼성전자는 전장보다 1.60% 오른 18만3천700원에 장을 마쳤다.",
+        "SK하이닉스는 전장보다 0.08% 오른 117만8천원에 거래를 마쳤다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-24 16:16 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.24(목) 핵심 3줄\n\n삼성전자와 SK하이닉스, 트럼프 반도체 수출통제 유보 속 상승 마감\n\n① 도널드 트럼프 미국 대통령이 대중 반도체 수출통제 강화법안 서명을 유보했다.\n② 삼성전자는 전장보다 1.60% 오른 18만3천700원에 장을 마쳤다.\n③ SK하이닉스는 전장보다 0.08% 오른 117만8천원에 거래를 마쳤다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-24 16:16 KST)\n원문: https://www.yna.co.kr/view/AKR20261224035951008\n제목: 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261224035951008",
+      "guid:https://www.yna.co.kr/view/akr20261224035951008",
+      "title:특징주삼전닉스트럼프반도체수출통제제동에상승마감종합"
+    ],
+    "ai_polished": true,
+    "score": 47.97,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261224-2345-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "BUSINESS",
+    "headline": "ASML plans lobbying push against U.S. chip bill",
+    "facts": [
+      "ASML plans to lobby U.S. lawmakers to change implementation mechanisms in the MATCH Act to protect its equipment in China.",
+      "The Dutch company is seeking the ability to service its machines in China and to seek licenses on a case-by-case basis.",
+      "Both chambers of Congress passed the package of chip control bills unanimously on Sunday and Monday."
+    ],
+    "source_name": "CNBC",
+    "article_title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "article_url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+    "guid": "108576411",
+    "published_at": "2026-12-23T17:10:38+00:00",
+    "published_at_kst": "2026-12-24T02:10:38+09:00",
+    "card_image": "output/20261224-2345-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 24, 2026",
+      "category": "BUSINESS",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "ASML plans lobbying push against U.S. chip bill",
+      "facts": [
+        "ASML plans to lobby U.S. lawmakers to change implementation mechanisms in the MATCH Act to protect its equipment in China.",
+        "The Dutch company is seeking the ability to service its machines in China and to seek licenses on a case-by-case basis.",
+        "Both chambers of Congress passed the package of chip control bills unanimously on Sunday and Monday."
+      ],
+      "source": "Source: CNBC (Dec 24, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "ASML plans lobbying push against U.S. chip bill\n\n• ASML plans to lobby U.S. lawmakers to change implementation mechanisms in the…\n• The Dutch company is seeking the ability to service its machines in China and…\n• Both chambers of Congress passed the package of chip control bills…",
+    "reply": "Source: CNBC (Dec 24, 2026)\nArticle: https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "guid:108576411",
+      "title:asmlplanslobbyingpushagainstusaichipbillthattargetednvidia"
+    ],
+    "ai_polished": true,
+    "score": 45.59,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
