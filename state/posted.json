@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T17:48:37.101144+00:00",
+  "updated_at": "2026-12-24T03:00:34.385552+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -181,13 +181,43 @@
       ],
       "selected_at": "2026-12-23T17:48:37.101144+00:00",
       "bundle": "output/20261224-0248-bundle.json"
+    },
+    {
+      "run_id": "20261224-1200",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
+      "headline": "SK하이닉스, AI·반도체 펀드에 100억달러 출자 결정",
+      "url": "https://www.yna.co.kr/view/AKR20261224018051003",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261224018051003",
+        "guid:https://www.yna.co.kr/view/akr20261224018051003",
+        "title:sk하이닉스ai반도체펀드에134조산업전반중장기투자종합"
+      ],
+      "selected_at": "2026-12-24T03:00:34.385552+00:00",
+      "bundle": "output/20261224-1200-bundle.json"
+    },
+    {
+      "run_id": "20261224-1200",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "headline": "U.S. and China extend trade truce through July 10",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "guid:108577012",
+        "title:uschinaextendtradetrucebysixmonthsastrumpweighsaichipexportbill"
+      ],
+      "selected_at": "2026-12-24T03:00:34.385552+00:00",
+      "bundle": "output/20261224-1200-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261224-0248",
-    "generated_at": "2026-12-23T17:48:37.101144+00:00",
-    "bundle": "output/20261224-0248-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261223171400009",
-    "gl_url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    "run_id": "20261224-1200",
+    "generated_at": "2026-12-24T03:00:34.385552+00:00",
+    "bundle": "output/20261224-1200-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261224018051003",
+    "gl_url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
   }
 }

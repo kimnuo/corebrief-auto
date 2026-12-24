@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261224-1200",
+  "generated_at": "2026-12-24T03:00:34.385552+00:00",
+  "generated_at_kst": "2026-12-24T12:00:34.385552+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "산업 · 기업",
+    "headline": "SK하이닉스, AI·반도체 펀드에 100억달러 출자 결정",
+    "facts": [
+      "SK하이닉스가 내년 인공지능과 반도체 펀드에 100억달러를 출자하기로 24일 공시했다.",
+      "펀드 출자금은 내년 1년간 분기별로 나눠 현금으로 납입될 예정이다.",
+      "운용은 외부 전문 운용사가 맡아 독립적으로 투자 종목을 선정할 계획이다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261224018051003",
+    "guid": "https://www.yna.co.kr/view/AKR20261224018051003",
+    "published_at": "2026-12-23T23:16:25+00:00",
+    "published_at_kst": "2026-12-24T08:16:25+09:00",
+    "card_image": "output/20261224-1200-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.24",
+      "category": "산업 · 기업",
+      "kicker": "핵심 3줄 요약",
+      "headline": "SK하이닉스, AI·반도체 펀드에 100억달러 출자 결정",
+      "facts": [
+        "SK하이닉스가 내년 인공지능과 반도체 펀드에 100억달러를 출자하기로 24일 공시했다.",
+        "펀드 출자금은 내년 1년간 분기별로 나눠 현금으로 납입될 예정이다.",
+        "운용은 외부 전문 운용사가 맡아 독립적으로 투자 종목을 선정할 계획이다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-24 08:16 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.24(목) 핵심 3줄\n\nSK하이닉스, AI·반도체 펀드에 100억달러 출자 결정\n\n① SK하이닉스가 내년 인공지능과 반도체 펀드에 100억달러를 출자하기로 24일 공시했다.\n② 펀드 출자금은 내년 1년간 분기별로 나눠 현금으로 납입될 예정이다.\n③ 운용은 외부 전문 운용사가 맡아 독립적으로 투자 종목을 선정할 계획이다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-24 08:16 KST)\n원문: https://www.yna.co.kr/view/AKR20261224018051003\n제목: SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261224018051003",
+      "guid:https://www.yna.co.kr/view/akr20261224018051003",
+      "title:sk하이닉스ai반도체펀드에134조산업전반중장기투자종합"
+    ],
+    "ai_polished": true,
+    "score": 66.03,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261224-1200-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "WORLD · POLICY",
+    "headline": "U.S. and China extend trade truce through July 10",
+    "facts": [
+      "The U.S. and China agreed Wednesday to extend their trade truce by six months through July 10.",
+      "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced the extension in a joint statement.",
+      "President Donald Trump is currently weighing whether to sign bipartisan legislation tightening AI chip export controls."
+    ],
+    "source_name": "CNBC",
+    "article_title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "article_url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+    "guid": "108577012",
+    "published_at": "2026-12-23T22:12:49+00:00",
+    "published_at_kst": "2026-12-24T07:12:49+09:00",
+    "card_image": "output/20261224-1200-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 24, 2026",
+      "category": "WORLD · POLICY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "U.S. and China extend trade truce through July 10",
+      "facts": [
+        "The U.S. and China agreed Wednesday to extend their trade truce by six months through July 10.",
+        "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced the extension in a joint statement.",
+        "President Donald Trump is currently weighing whether to sign bipartisan legislation tightening AI chip export controls."
+      ],
+      "source": "Source: CNBC (Dec 24, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "U.S. and China extend trade truce through July 10\n\n• The U.S. and China agreed Wednesday to extend their trade truce by six…\n• Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer…\n• President Donald Trump is currently weighing whether to sign bipartisan…",
+    "reply": "Source: CNBC (Dec 24, 2026)\nArticle: https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "guid:108577012",
+      "title:uschinaextendtradetrucebysixmonthsastrumpweighsaichipexportbill"
+    ],
+    "ai_polished": true,
+    "score": 87.18,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
