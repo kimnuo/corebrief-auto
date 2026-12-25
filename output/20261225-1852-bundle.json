@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261225-1852",
+  "generated_at": "2026-12-25T09:52:37.785253+00:00",
+  "generated_at_kst": "2026-12-25T18:52:37.785253+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "세계 · 국제",
+    "headline": "중국 관영매체, 미국의 수출통제 현대화법에 반발",
+    "facts": [
+      "중국공산당 기관지 인민일보는 미국의 압박이 중국의 과학기술 혁신에 디딤돌이 될 것이라고 논평했다.",
+      "중국 외교부 궈자쿤 대변인은 정례 기자회견에서 법안이 시행되면 중국은 반드시 단호히 반격하겠다고 밝혔다.",
+      "중국 매체는 해당 법안이 양국 관계를 훼손하고 국제 경제·무역 질서를 파괴할 것이라고 전했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261225049351089",
+    "guid": "https://www.yna.co.kr/view/AKR20261225049351089",
+    "published_at": "2026-12-25T09:27:23+00:00",
+    "published_at_kst": "2026-12-25T18:27:23+09:00",
+    "card_image": "output/20261225-1852-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.25",
+      "category": "세계 · 국제",
+      "kicker": "핵심 3줄 요약",
+      "headline": "중국 관영매체, 미국의 수출통제 현대화법에 반발",
+      "facts": [
+        "중국공산당 기관지 인민일보는 미국의 압박이 중국의 과학기술 혁신에 디딤돌이 될 것이라고 논평했다.",
+        "중국 외교부 궈자쿤 대변인은 정례 기자회견에서 법안이 시행되면 중국은 반드시 단호히 반격하겠다고 밝혔다.",
+        "중국 매체는 해당 법안이 양국 관계를 훼손하고 국제 경제·무역 질서를 파괴할 것이라고 전했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-25 18:27 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.25(금) 핵심 3줄\n\n중국 관영매체, 미국의 수출통제 현대화법에 반발\n\n① 중국공산당 기관지 인민일보는 미국의 압박이 중국의 과학기술 혁신에 디딤돌이 될 것이라고 논평했다.\n② 중국 외교부 궈자쿤 대변인은 정례 기자회견에서 법안이 시행되면 중국은 반드시 단호히 반격하겠다고 밝혔다.\n③ 중국 매체는 해당 법안이 양국 관계를 훼손하고 국제 경제·무역 질서를 파괴할 것이라고 전했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-25 18:27 KST)\n원문: https://www.yna.co.kr/view/AKR20261225049351089\n제목: 中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261225049351089",
+      "guid:https://www.yna.co.kr/view/akr20261225049351089",
+      "title:관영매체반도체법에기술혁신의디딤돌될것종합"
+    ],
+    "ai_polished": true,
+    "score": 43.52,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261225-1852-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "South Korea AI boom reshapes technology and stock market in 2026",
+    "facts": [
+      "South Korea experienced an artificial intelligence boom that affected chip workers pay, student degrees, public services, and pop culture in 2026.",
+      "The benchmark Kospi crossed 5000 for the first time in intraday trading on Jan. 22 and climbed to a record close of 9114.55 on June 22.",
+      "The Kospi closed at 5173.41 on Dec. 22, which was about 43 percent below its June closing peak."
+    ],
+    "source_name": "CNBC",
+    "article_title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "article_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "guid": "108559930",
+    "published_at": "2026-12-24T06:41:17+00:00",
+    "published_at_kst": "2026-12-24T15:41:17+09:00",
+    "card_image": "output/20261225-1852-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 25, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "South Korea AI boom reshapes technology and stock market in 2026",
+      "facts": [
+        "South Korea experienced an artificial intelligence boom that affected chip workers pay, student degrees, public services, and pop culture in 2026.",
+        "The benchmark Kospi crossed 5000 for the first time in intraday trading on Jan. 22 and climbed to a record close of 9114.55 on June 22.",
+        "The Kospi closed at 5173.41 on Dec. 22, which was about 43 percent below its June closing peak."
+      ],
+      "source": "Source: CNBC (Dec 24, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "South Korea AI boom reshapes technology and stock market in 2026\n\n• South Korea experienced an artificial intelligence boom that affected…\n• The benchmark Kospi crossed 5000 for the first time in intraday…\n• The Kospi closed at 5173.41 on Dec. 22, which was about 43 percent…",
+    "reply": "Source: CNBC (Dec 24, 2026)\nArticle: https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "guid:108559930",
+      "title:fromakospiboomtokpopaihowthetechnologyreshapedsouthkoreain2026"
+    ],
+    "ai_polished": true,
+    "score": 38.32,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

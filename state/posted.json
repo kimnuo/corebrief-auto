@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T02:53:58.232998+00:00",
+  "updated_at": "2026-12-25T09:52:37.785253+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -271,13 +271,43 @@
       ],
       "selected_at": "2026-12-25T02:53:58.232998+00:00",
       "bundle": "output/20261225-1153-bundle.json"
+    },
+    {
+      "run_id": "20261225-1852",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)",
+      "headline": "중국 관영매체, 미국의 수출통제 현대화법에 반발",
+      "url": "https://www.yna.co.kr/view/AKR20261225049351089",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261225049351089",
+        "guid:https://www.yna.co.kr/view/akr20261225049351089",
+        "title:관영매체반도체법에기술혁신의디딤돌될것종합"
+      ],
+      "selected_at": "2026-12-25T09:52:37.785253+00:00",
+      "bundle": "output/20261225-1852-bundle.json"
+    },
+    {
+      "run_id": "20261225-1852",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "headline": "South Korea AI boom reshapes technology and stock market in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+        "guid:108559930",
+        "title:fromakospiboomtokpopaihowthetechnologyreshapedsouthkoreain2026"
+      ],
+      "selected_at": "2026-12-25T09:52:37.785253+00:00",
+      "bundle": "output/20261225-1852-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261225-1153",
-    "generated_at": "2026-12-25T02:53:58.232998+00:00",
-    "bundle": "output/20261225-1153-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261224174600002",
-    "gl_url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+    "run_id": "20261225-1852",
+    "generated_at": "2026-12-25T09:52:37.785253+00:00",
+    "bundle": "output/20261225-1852-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261225049351089",
+    "gl_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
   }
 }
