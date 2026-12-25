@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261225-1153",
+  "generated_at": "2026-12-25T02:53:58.232998+00:00",
+  "generated_at_kst": "2026-12-25T11:53:58.232998+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "산업 · 기업",
+    "headline": "4대 금융지주, 연말 조직개편서 포용금융 및 AI 보안 강화",
+    "facts": [
+      "KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 정보보호 역량 강화에 힘을 싣고 있다.",
+      "KB금융과 우리금융은 지주와 은행에 최고포용금융책임자(CIFO)를 지정해 포용금융 추진 업무를 총괄하도록 했다.",
+      "하나금융은 ESG본부를 ESG·포용금융본부로 확대 개편하고 하나은행 리테일사업본부를 포용금융본부로 개편했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+    "article_url": "https://www.yna.co.kr/view/AKR20261224174600002",
+    "guid": "https://www.yna.co.kr/view/AKR20261224174600002",
+    "published_at": "2026-12-24T23:00:01+00:00",
+    "published_at_kst": "2026-12-25T08:00:01+09:00",
+    "card_image": "output/20261225-1153-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.25",
+      "category": "산업 · 기업",
+      "kicker": "핵심 3줄 요약",
+      "headline": "4대 금융지주, 연말 조직개편서 포용금융 및 AI 보안 강화",
+      "facts": [
+        "KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 정보보호 역량 강화에 힘을 싣고 있다.",
+        "KB금융과 우리금융은 지주와 은행에 최고포용금융책임자(CIFO)를 지정해 포용금융 추진 업무를 총괄하도록 했다.",
+        "하나금융은 ESG본부를 ESG·포용금융본부로 확대 개편하고 하나은행 리테일사업본부를 포용금융본부로 개편했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-25 08:00 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.25(금) 핵심 3줄\n\n4대 금융지주, 연말 조직개편서 포용금융 및 AI 보안 강화\n\n① KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 정보보호 역량 강화에 힘을 싣고 있다.\n② KB금융과 우리금융은 지주와 은행에 최고포용금융책임자(CIFO)를 지정해 포용금융 추진 업무를 총괄하도록 했다.\n③ 하나금융은 ESG본부를 ESG·포용금융본부로 확대 개편하고 하나은행 리테일사업본부를 포용금융본부로 개편했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-25 08:00 KST)\n원문: https://www.yna.co.kr/view/AKR20261224174600002\n제목: 4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261224174600002",
+      "guid:https://www.yna.co.kr/view/akr20261224174600002",
+      "title:4대금융지주내년조직개편화두는포용금융ai보안강화"
+    ],
+    "ai_polished": true,
+    "score": 44.5,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261225-1153-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "AI Developers Launch New Voice Capabilities to Capture Market",
+    "facts": [
+      "OpenAI, Anthropic and Meta have released products and features allowing users to complete tasks by speaking.",
+      "Gartner expects autonomous enterprise voice interactions to grow from under ten percent to over seventy percent by 2030.",
+      "OpenAI introduced Skydive, a new interface enabling users to control their computer by talking to it."
+    ],
+    "source_name": "CNBC",
+    "article_title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+    "article_url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+    "guid": "108576362",
+    "published_at": "2026-12-23T12:00:01+00:00",
+    "published_at_kst": "2026-12-23T21:00:01+09:00",
+    "card_image": "output/20261225-1153-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 25, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "AI Developers Launch New Voice Capabilities to Capture Market",
+      "facts": [
+        "OpenAI, Anthropic and Meta have released products and features allowing users to complete tasks by speaking.",
+        "Gartner expects autonomous enterprise voice interactions to grow from under ten percent to over seventy percent by 2030.",
+        "OpenAI introduced Skydive, a new interface enabling users to control their computer by talking to it."
+      ],
+      "source": "Source: CNBC (Dec 23, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "AI Developers Launch New Voice Capabilities to Capture Market\n\n• OpenAI, Anthropic and Meta have released products and features…\n• Gartner expects autonomous enterprise voice interactions to grow from…\n• OpenAI introduced Skydive, a new interface enabling users to control…",
+    "reply": "Source: CNBC (Dec 23, 2026)\nArticle: https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "guid:108576362",
+      "title:aientersitsvoiceeraasopenaianthropicandmetavietowinusers"
+    ],
+    "ai_polished": true,
+    "score": 41.71,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
