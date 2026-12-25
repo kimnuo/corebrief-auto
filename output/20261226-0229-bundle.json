@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261226-0229",
+  "generated_at": "2026-12-25T17:29:14.153986+00:00",
+  "generated_at_kst": "2026-12-26T02:29:14.153986+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "세계 · 국제",
+    "headline": "중국 관영매체, 미국의 수출통제 현대화법에 기술혁신 디딤돌 될 것이라 주장",
+    "facts": [
+      "중국공산당 기관지 인민일보는 미국의 수출통제 현대화법에 따른 외부 압박이 오히려 중국의 과학기술 혁신이 돌파를 이루는 데 디딤돌이 될 것이라고 주장했다.",
+      "인민일보는 과거 화웨이에 대한 미국의 압박 속에서도 중국이 기술 돌파를 이뤘으며 거대한 내수시장과 완비된 산업 시스템 등이 혁신의 배경이라고 밝혔다.",
+      "중국 외교부 궈자쿤 대변인은 정례 기자회견에서 미국이 법안 시행을 추진할 경우 중국은 반드시 단호히 반격할 것이라고 재확인했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"",
+    "article_url": "https://www.yna.co.kr/view/AKR20261225049300089",
+    "guid": "https://www.yna.co.kr/view/AKR20261225049300089",
+    "published_at": "2026-12-25T08:08:15+00:00",
+    "published_at_kst": "2026-12-25T17:08:15+09:00",
+    "card_image": "output/20261226-0229-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.26",
+      "category": "세계 · 국제",
+      "kicker": "핵심 3줄 요약",
+      "headline": "중국 관영매체, 미국의 수출통제 현대화법에 기술혁신 디딤돌 될 것이라 주장",
+      "facts": [
+        "중국공산당 기관지 인민일보는 미국의 수출통제 현대화법에 따른 외부 압박이 오히려 중국의 과학기술 혁신이 돌파를 이루는 데 디딤돌이 될 것이라고 주장했다.",
+        "인민일보는 과거 화웨이에 대한 미국의 압박 속에서도 중국이 기술 돌파를 이뤘으며 거대한 내수시장과 완비된 산업 시스템 등이 혁신의 배경이라고 밝혔다.",
+        "중국 외교부 궈자쿤 대변인은 정례 기자회견에서 미국이 법안 시행을 추진할 경우 중국은 반드시 단호히 반격할 것이라고 재확인했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-25 17:08 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.26(토) 핵심 3줄\n\n중국 관영매체, 미국의 수출통제 현대화법에 기술혁신 디딤돌 될 것이라 주장\n\n① 중국공산당 기관지 인민일보는 미국의 수출통제 현대화법에 따른 외부 압박이 오히려 중국의 과학기술 혁신이 돌파를 이루는 데 디딤돌이 될 것이라고 주장했다.\n② 인민일보는 과거 화웨이에 대한 미국의 압박 속에서도 중국이 기술 돌파를 이뤘으며 거대한 내수시장과 완비된 산업 시스템 등이 혁신의 배경이라고 밝혔다.\n③ 중국 외교부 궈자쿤 대변인은 정례 기자회견에서 미국이 법안 시행을 추진할 경우 중국은 반드시 단호히 반격할 것이라고 재확인했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-25 17:08 KST)\n원문: https://www.yna.co.kr/view/AKR20261225049300089\n제목: 中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261225049300089",
+      "guid:https://www.yna.co.kr/view/akr20261225049300089",
+      "title:관영매체반도체법에기술혁신의디딤돌될것"
+    ],
+    "ai_polished": true,
+    "score": 42.18,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261226-0229-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "WORLD · POLICY",
+    "headline": "China warns US chip export controls will cause global supply chain chaos",
+    "facts": [
+      "China warned that new US chip export controls will lead to massive disruption and chaos in international supply chains.",
+      "President Trump stated that he would sign the legislation after Congress passed it earlier in the week.",
+      "Trump acknowledged that the new laws would likely cause a large-scale trade war and worse."
+    ],
+    "source_name": "BBC",
+    "article_title": "China warns of global economic chaos over US chip law",
+    "article_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "guid": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
+    "published_at": "2026-12-25T14:01:20+00:00",
+    "published_at_kst": "2026-12-25T23:01:20+09:00",
+    "card_image": "output/20261226-0229-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 26, 2026",
+      "category": "WORLD · POLICY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "China warns US chip export controls will cause global supply chain chaos",
+      "facts": [
+        "China warned that new US chip export controls will lead to massive disruption and chaos in international supply chains.",
+        "President Trump stated that he would sign the legislation after Congress passed it earlier in the week.",
+        "Trump acknowledged that the new laws would likely cause a large-scale trade war and worse."
+      ],
+      "source": "Source: BBC (Dec 25, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "China warns US chip export controls will cause global supply chain chaos\n\n• China warned that new US chip export controls will lead to massive…\n• President Trump stated that he would sign the legislation after…\n• Trump acknowledged that the new laws would likely cause a…",
+    "reply": "Source: BBC (Dec 25, 2026)\nArticle: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "guid:https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
+      "title:chinawarnsofglobaleconomicchaosoveruschiplaw"
+    ],
+    "ai_polished": true,
+    "score": 40.81,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

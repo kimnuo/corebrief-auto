@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T09:52:37.785253+00:00",
+  "updated_at": "2026-12-25T17:29:14.153986+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -301,13 +301,43 @@
       ],
       "selected_at": "2026-12-25T09:52:37.785253+00:00",
       "bundle": "output/20261225-1852-bundle.json"
+    },
+    {
+      "run_id": "20261226-0229",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"",
+      "headline": "중국 관영매체, 미국의 수출통제 현대화법에 기술혁신 디딤돌 될 것이라 주장",
+      "url": "https://www.yna.co.kr/view/AKR20261225049300089",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261225049300089",
+        "guid:https://www.yna.co.kr/view/akr20261225049300089",
+        "title:관영매체반도체법에기술혁신의디딤돌될것"
+      ],
+      "selected_at": "2026-12-25T17:29:14.153986+00:00",
+      "bundle": "output/20261226-0229-bundle.json"
+    },
+    {
+      "run_id": "20261226-0229",
+      "platform": "gl",
+      "source": "BBC",
+      "title": "China warns of global economic chaos over US chip law",
+      "headline": "China warns US chip export controls will cause global supply chain chaos",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "keys": [
+        "url:https://bbc.co.uk/news/articles/c9x22ny8pjpno",
+        "guid:https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
+        "title:chinawarnsofglobaleconomicchaosoveruschiplaw"
+      ],
+      "selected_at": "2026-12-25T17:29:14.153986+00:00",
+      "bundle": "output/20261226-0229-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261225-1852",
-    "generated_at": "2026-12-25T09:52:37.785253+00:00",
-    "bundle": "output/20261225-1852-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261225049351089",
-    "gl_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+    "run_id": "20261226-0229",
+    "generated_at": "2026-12-25T17:29:14.153986+00:00",
+    "bundle": "output/20261226-0229-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261225049300089",
+    "gl_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   }
 }
