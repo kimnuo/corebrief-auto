@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261226-1825",
+  "generated_at": "2026-12-26T09:25:13.381979+00:00",
+  "generated_at_kst": "2026-12-26T18:25:13.381979+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "금융위원회, 신임 금융정책국장에 이동훈 대변인 임명",
+    "facts": [
+      "금융위원회는 24일 신임 금융정책국장으로 이동훈 대변인을 임명했다.",
+      "이동훈 국장은 서울대 경제학과를 졸업하고 행정고시 44회로 공직에 입문했다.",
+      "이번 인사는 전요섭 사무처장 승진으로 공석이었던 금융정책국장 자리를 채우기 위해 단행됐다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261224142951002",
+    "guid": "https://www.yna.co.kr/view/AKR20261224142951002",
+    "published_at": "2026-12-24T10:40:35+00:00",
+    "published_at_kst": "2026-12-24T19:40:35+09:00",
+    "card_image": "output/20261226-1825-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.26",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "금융위원회, 신임 금융정책국장에 이동훈 대변인 임명",
+      "facts": [
+        "금융위원회는 24일 신임 금융정책국장으로 이동훈 대변인을 임명했다.",
+        "이동훈 국장은 서울대 경제학과를 졸업하고 행정고시 44회로 공직에 입문했다.",
+        "이번 인사는 전요섭 사무처장 승진으로 공석이었던 금융정책국장 자리를 채우기 위해 단행됐다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-24 19:40 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.26(토) 핵심 3줄\n\n금융위원회, 신임 금융정책국장에 이동훈 대변인 임명\n\n① 금융위원회는 24일 신임 금융정책국장으로 이동훈 대변인을 임명했다.\n② 이동훈 국장은 서울대 경제학과를 졸업하고 행정고시 44회로 공직에 입문했다.\n③ 이번 인사는 전요섭 사무처장 승진으로 공석이었던 금융정책국장 자리를 채우기 위해 단행됐다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-24 19:40 KST)\n원문: https://www.yna.co.kr/view/AKR20261224142951002\n제목: 금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261224142951002",
+      "guid:https://www.yna.co.kr/view/akr20261224142951002",
+      "title:금융위금융정책국장에막내이동훈발탁성과중심인사종합"
+    ],
+    "ai_polished": true,
+    "score": 40.87,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261226-1825-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "BUSINESS",
+    "headline": "Investor Rick Heitzmann targets cybersecurity amid rising AI attacks",
+    "facts": [
+      "FirstMark Capital founder and partner Rick Heitzmann is aggressively investing in cybersecurity due to the rise of AI-driven attacks.",
+      "The Global X Cybersecurity exchange-traded fund reached an all-time high on Thursday and returned more than 100% this year.",
+      "Microsoft CEO Satya Nadella warned that AI-powered cyberattacks could impose a permanent tax on businesses."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "article_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "guid": "108577023",
+    "published_at": "2026-12-24T16:34:28+00:00",
+    "published_at_kst": "2026-12-25T01:34:28+09:00",
+    "card_image": "output/20261226-1825-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 26, 2026",
+      "category": "BUSINESS",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Investor Rick Heitzmann targets cybersecurity amid rising AI attacks",
+      "facts": [
+        "FirstMark Capital founder and partner Rick Heitzmann is aggressively investing in cybersecurity due to the rise of AI-driven attacks.",
+        "The Global X Cybersecurity exchange-traded fund reached an all-time high on Thursday and returned more than 100% this year.",
+        "Microsoft CEO Satya Nadella warned that AI-powered cyberattacks could impose a permanent tax on businesses."
+      ],
+      "source": "Source: CNBC (Dec 25, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Investor Rick Heitzmann targets cybersecurity amid rising AI attacks\n\n• FirstMark Capital founder and partner Rick Heitzmann is aggressively…\n• The Global X Cybersecurity exchange-traded fund reached an all-time…\n• Microsoft CEO Satya Nadella warned that AI-powered cyberattacks…",
+    "reply": "Source: CNBC (Dec 25, 2026)\nArticle: https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "guid:108577023",
+      "title:weaponizedaimakescybersecuritymytopplayin2027saysearlyairbnbinvestorrickheitzmann"
+    ],
+    "ai_polished": true,
+    "score": 27.5,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

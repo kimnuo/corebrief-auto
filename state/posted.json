@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T02:45:37.595038+00:00",
+  "updated_at": "2026-12-26T09:25:13.381979+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -361,13 +361,43 @@
       ],
       "selected_at": "2026-12-26T02:45:37.595038+00:00",
       "bundle": "output/20261226-1145-bundle.json"
+    },
+    {
+      "run_id": "20261226-1825",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
+      "headline": "금융위원회, 신임 금융정책국장에 이동훈 대변인 임명",
+      "url": "https://www.yna.co.kr/view/AKR20261224142951002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261224142951002",
+        "guid:https://www.yna.co.kr/view/akr20261224142951002",
+        "title:금융위금융정책국장에막내이동훈발탁성과중심인사종합"
+      ],
+      "selected_at": "2026-12-26T09:25:13.381979+00:00",
+      "bundle": "output/20261226-1825-bundle.json"
+    },
+    {
+      "run_id": "20261226-1825",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "headline": "Investor Rick Heitzmann targets cybersecurity amid rising AI attacks",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "guid:108577023",
+        "title:weaponizedaimakescybersecuritymytopplayin2027saysearlyairbnbinvestorrickheitzmann"
+      ],
+      "selected_at": "2026-12-26T09:25:13.381979+00:00",
+      "bundle": "output/20261226-1825-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261226-1145",
-    "generated_at": "2026-12-26T02:45:37.595038+00:00",
-    "bundle": "output/20261226-1145-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261226024700075",
-    "gl_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    "run_id": "20261226-1825",
+    "generated_at": "2026-12-26T09:25:13.381979+00:00",
+    "bundle": "output/20261226-1825-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261224142951002",
+    "gl_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
   }
 }
