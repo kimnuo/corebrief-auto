@@ -53,7 +53,14 @@
     "score": 46.48,
     "publish": {
       "threads": {
-        "state": "pending"
+        "state": "error",
+        "error": "Threads API HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AxOFT_FJc6ivx9UwLcpYPJT\"}}",
+        "failed_at": "2026-12-26T02:45:45.525301+00:00"
+      },
+      "instagram": {
+        "state": "error",
+        "error": "Instagram API HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AndZlm8JfWYOwRU6ZAueSnH\"}}",
+        "failed_at": "2026-12-26T02:45:46.762460+00:00"
       }
     },
     "card_image_jpg": "output/20261226-1145-kr.jpg"
@@ -107,8 +114,12 @@
     "score": 33.67,
     "publish": {
       "x": {
-        "state": "pending"
+        "state": "skipped",
+        "reason": "missing X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET",
+        "note": "X API 무료 플랜은 게시 한도(월 약 500건, 변동 가능)와 앱 권한(Read and Write) 확인 필요",
+        "checked_at": "2026-12-26T02:45:46.763255+00:00"
       }
     }
-  }
+  },
+  "publish_checked_at": "2026-12-26T02:45:46.763269+00:00"
 }
