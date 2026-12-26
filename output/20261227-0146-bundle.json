@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261227-0146",
+  "generated_at": "2026-12-26T16:46:34.554748+00:00",
+  "generated_at_kst": "2026-12-27T01:46:34.554748+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "산업 · 기업",
+    "headline": "네이버클라우드 공공기관용 서비스 침해사고로 관리자 정보 유출",
+    "facts": [
+      "네이버클라우드는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스에서 외부 공격자의 비정상 접근 시도를 인지해 관계 기관에 신고했다.",
+      "이번 사고로 NKS 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부가 유출됐다.",
+      "사고 영향은 일부 고객사의 관리자 계정에 한정됐으며 해당 공공기관 서비스 이용자의 피해는 없다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+    "article_url": "https://www.yna.co.kr/view/AKR20261225061400017",
+    "guid": "https://www.yna.co.kr/view/AKR20261225061400017",
+    "published_at": "2026-12-25T10:48:28+00:00",
+    "published_at_kst": "2026-12-25T19:48:28+09:00",
+    "card_image": "output/20261227-0146-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.27",
+      "category": "산업 · 기업",
+      "kicker": "핵심 3줄 요약",
+      "headline": "네이버클라우드 공공기관용 서비스 침해사고로 관리자 정보 유출",
+      "facts": [
+        "네이버클라우드는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스에서 외부 공격자의 비정상 접근 시도를 인지해 관계 기관에 신고했다.",
+        "이번 사고로 NKS 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부가 유출됐다.",
+        "사고 영향은 일부 고객사의 관리자 계정에 한정됐으며 해당 공공기관 서비스 이용자의 피해는 없다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-25 19:48 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.27(일) 핵심 3줄\n\n네이버클라우드 공공기관용 서비스 침해사고로 관리자 정보 유출\n\n① 네이버클라우드는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스에서 외부 공격자의 비정상 접근 시도를 인지해 관계 기관에 신고했다.\n② 이번 사고로 NKS 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부가 유출됐다.\n③ 사고 영향은 일부 고객사의 관리자 계정에 한정됐으며 해당 공공기관 서비스 이용자의 피해는 없다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-25 19:48 KST)\n원문: https://www.yna.co.kr/view/AKR20261225061400017\n제목: 네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261225061400017",
+      "guid:https://www.yna.co.kr/view/akr20261225061400017",
+      "title:네이버클라우드공공기관용서비스해킹관리자정보유출"
+    ],
+    "ai_polished": true,
+    "score": 32.09,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261227-0146-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Tech CEOs Highlight Critical Thinking and AI Error Correction in Hiring",
+    "facts": [
+      "Tech CEO Paul Stokes looks for job candidates who can spot and question mistakes made by artificial intelligence.",
+      "The World Economic Forum Future of Jobs Report 2027 lists AI literacy as a core skill identified by 53 percent of employers.",
+      "Research from the Institute of Student Employers found that nearly 90 percent of employers expect roles to be reshaped by AI."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+    "article_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+    "guid": "108577143",
+    "published_at": "2026-12-25T01:00:01+00:00",
+    "published_at_kst": "2026-12-25T10:00:01+09:00",
+    "card_image": "output/20261227-0146-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 27, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Tech CEOs Highlight Critical Thinking and AI Error Correction in Hiring",
+      "facts": [
+        "Tech CEO Paul Stokes looks for job candidates who can spot and question mistakes made by artificial intelligence.",
+        "The World Economic Forum Future of Jobs Report 2027 lists AI literacy as a core skill identified by 53 percent of employers.",
+        "Research from the Institute of Student Employers found that nearly 90 percent of employers expect roles to be reshaped by AI."
+      ],
+      "source": "Source: CNBC (Dec 25, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Tech CEOs Highlight Critical Thinking and AI Error Correction in Hiring\n\n• Tech CEO Paul Stokes looks for job candidates who can spot and…\n• The World Economic Forum Future of Jobs Report 2027 lists AI…\n• Research from the Institute of Student Employers found that nearly 90…",
+    "reply": "Source: CNBC (Dec 25, 2026)\nArticle: https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "guid:108577143",
+      "title:techceostopinterviewtipbereadytoexplainhowyoucaughtaimistakes"
+    ],
+    "ai_polished": true,
+    "score": 26.67,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

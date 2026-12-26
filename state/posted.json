@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T09:25:13.381979+00:00",
+  "updated_at": "2026-12-26T16:46:34.554748+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -391,13 +391,43 @@
       ],
       "selected_at": "2026-12-26T09:25:13.381979+00:00",
       "bundle": "output/20261226-1825-bundle.json"
+    },
+    {
+      "run_id": "20261227-0146",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+      "headline": "네이버클라우드 공공기관용 서비스 침해사고로 관리자 정보 유출",
+      "url": "https://www.yna.co.kr/view/AKR20261225061400017",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261225061400017",
+        "guid:https://www.yna.co.kr/view/akr20261225061400017",
+        "title:네이버클라우드공공기관용서비스해킹관리자정보유출"
+      ],
+      "selected_at": "2026-12-26T16:46:34.554748+00:00",
+      "bundle": "output/20261227-0146-bundle.json"
+    },
+    {
+      "run_id": "20261227-0146",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "headline": "Tech CEOs Highlight Critical Thinking and AI Error Correction in Hiring",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "guid:108577143",
+        "title:techceostopinterviewtipbereadytoexplainhowyoucaughtaimistakes"
+      ],
+      "selected_at": "2026-12-26T16:46:34.554748+00:00",
+      "bundle": "output/20261227-0146-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261226-1825",
-    "generated_at": "2026-12-26T09:25:13.381979+00:00",
-    "bundle": "output/20261226-1825-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261224142951002",
-    "gl_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+    "run_id": "20261227-0146",
+    "generated_at": "2026-12-26T16:46:34.554748+00:00",
+    "bundle": "output/20261227-0146-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261225061400017",
+    "gl_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
   }
 }
