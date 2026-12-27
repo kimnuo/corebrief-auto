@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261228-0215",
+  "generated_at": "2026-12-27T17:15:55.568015+00:00",
+  "generated_at_kst": "2026-12-28T02:15:55.568015+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "주요 경제 연구기관장들, 내년 한국 경제 성장률 3.4~4.0% 전망",
+    "facts": [
+      "국내 주요 경제 연구기관장 6명을 상대로 실시한 설문조사 결과 내년 한국의 실질 GDP 성장률은 3.4~4.0%로 전망됐다.",
+      "성장률 전망치 평균은 3.7%로 정부 전망인 3.9%를 밑돌았다.",
+      "한미 기준금리 추가 인상에 따른 가계 부담과 내수 회복 지연이 위험 요인으로 꼽혔다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+    "article_url": "https://www.yna.co.kr/view/AKR20261226045300002",
+    "guid": "https://www.yna.co.kr/view/AKR20261226045300002",
+    "published_at": "2026-12-26T20:47:01+00:00",
+    "published_at_kst": "2026-12-27T05:47:01+09:00",
+    "card_image": "output/20261228-0215-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.28",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "주요 경제 연구기관장들, 내년 한국 경제 성장률 3.4~4.0% 전망",
+      "facts": [
+        "국내 주요 경제 연구기관장 6명을 상대로 실시한 설문조사 결과 내년 한국의 실질 GDP 성장률은 3.4~4.0%로 전망됐다.",
+        "성장률 전망치 평균은 3.7%로 정부 전망인 3.9%를 밑돌았다.",
+        "한미 기준금리 추가 인상에 따른 가계 부담과 내수 회복 지연이 위험 요인으로 꼽혔다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-27 05:47 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.28(월) 핵심 3줄\n\n주요 경제 연구기관장들, 내년 한국 경제 성장률 3.4~4.0% 전망\n\n① 국내 주요 경제 연구기관장 6명을 상대로 실시한 설문조사 결과 내년 한국의 실질 GDP 성장률은 3.4~4.0%로 전망됐다.\n② 성장률 전망치 평균은 3.7%로 정부 전망인 3.9%를 밑돌았다.\n③ 한미 기준금리 추가 인상에 따른 가계 부담과 내수 회복 지연이 위험 요인으로 꼽혔다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-27 05:47 KST)\n원문: https://www.yna.co.kr/view/AKR20261226045300002\n제목: ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261226045300002",
+      "guid:https://www.yna.co.kr/view/akr20261226045300002",
+      "title:2027경제전망한국경제3440성장ai금리가변수"
+    ],
+    "ai_polished": true,
+    "score": 43.51,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261228-0215-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Wall Street hopes for year-end rally outside of tech",
+    "facts": [
+      "Wall Street hopes Santa delivers a year-end rally.",
+      "Opportunities continue to be sought outside of tech.",
+      "Data is a real-time snapshot and delayed at least 15 minutes."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+    "article_url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+    "guid": "108576933",
+    "published_at": "2026-12-27T14:17:41+00:00",
+    "published_at_kst": "2026-12-27T23:17:41+09:00",
+    "card_image": "output/20261228-0215-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 28, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Wall Street hopes for year-end rally outside of tech",
+      "facts": [
+        "Wall Street hopes Santa delivers a year-end rally.",
+        "Opportunities continue to be sought outside of tech.",
+        "Data is a real-time snapshot and delayed at least 15 minutes."
+      ],
+      "source": "Source: CNBC (Dec 27, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Wall Street hopes for year-end rally outside of tech\n\n• Wall Street hopes Santa delivers a year-end rally.\n• Opportunities continue to be sought outside of tech.\n• Data is a real-time snapshot and delayed at least 15 minutes.",
+    "reply": "Source: CNBC (Dec 27, 2026)\nArticle: https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "guid:108576933",
+      "title:santaclausrallyhopescollidewithchipexportconcernshowwerepositioningourportfolio"
+    ],
+    "ai_polished": true,
+    "score": 26.98,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
