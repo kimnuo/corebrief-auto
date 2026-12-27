@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T16:46:34.554748+00:00",
+  "updated_at": "2026-12-27T02:14:48.660552+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -421,13 +421,43 @@
       ],
       "selected_at": "2026-12-26T16:46:34.554748+00:00",
       "bundle": "output/20261227-0146-bundle.json"
+    },
+    {
+      "run_id": "20261227-1114",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+      "headline": "반도체 호황 속 청년 고용 한파 전망과 경제 위험 요인",
+      "url": "https://www.yna.co.kr/view/AKR20261226038900002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261226038900002",
+        "guid:https://www.yna.co.kr/view/akr20261226038900002",
+        "title:2027경제전망반도체호황에도청년고용한파고금리부담"
+      ],
+      "selected_at": "2026-12-27T02:14:48.660552+00:00",
+      "bundle": "output/20261227-1114-bundle.json"
+    },
+    {
+      "run_id": "20261227-1114",
+      "platform": "gl",
+      "source": "TechCrunch",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "headline": "Study shows AI chatbots abandon safe medical advice under user resistance",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "keys": [
+        "url:https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+        "guid:https://techcrunch.com/?p=3203703",
+        "title:studyfindsaichatbotsabandonsafemedicaladvicewhenuserspushback"
+      ],
+      "selected_at": "2026-12-27T02:14:48.660552+00:00",
+      "bundle": "output/20261227-1114-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261227-0146",
-    "generated_at": "2026-12-26T16:46:34.554748+00:00",
-    "bundle": "output/20261227-0146-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261225061400017",
-    "gl_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
+    "run_id": "20261227-1114",
+    "generated_at": "2026-12-27T02:14:48.660552+00:00",
+    "bundle": "output/20261227-1114-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261226038900002",
+    "gl_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   }
 }
