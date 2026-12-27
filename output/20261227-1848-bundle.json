@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261227-1848",
+  "generated_at": "2026-12-27T09:48:14.286115+00:00",
+  "generated_at_kst": "2026-12-27T18:48:14.286115+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "산업 · 기업",
+    "headline": "편의점 CU, AI 플랫폼 연동 포켓CU MCP 서비스 도입",
+    "facts": [
+      "편의점 CU는 챗GPT와 클로드, 카카오툴즈 등 인공지능 플랫폼에서 상품 추천과 재고 조회 등을 할 수 있는 포켓CU MCP 서비스를 이달부터 운영하고 있다.",
+      "고객은 각 AI 플랫폼의 메뉴에서 포켓CU를 검색해 연결하면 취향에 맞는 상품 추천과 할인 행사 정보 등을 이용할 수 있다.",
+      "CU는 향후 AI 에이전트 피클과도 연동하는 등 서비스 제공 플랫폼을 확대하고 기능을 고도화할 계획이다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+    "article_url": "https://www.yna.co.kr/view/AKR20261227012000030",
+    "guid": "https://www.yna.co.kr/view/AKR20261227012000030",
+    "published_at": "2026-12-26T23:35:52+00:00",
+    "published_at_kst": "2026-12-27T08:35:52+09:00",
+    "card_image": "output/20261227-1848-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.27",
+      "category": "산업 · 기업",
+      "kicker": "핵심 3줄 요약",
+      "headline": "편의점 CU, AI 플랫폼 연동 포켓CU MCP 서비스 도입",
+      "facts": [
+        "편의점 CU는 챗GPT와 클로드, 카카오툴즈 등 인공지능 플랫폼에서 상품 추천과 재고 조회 등을 할 수 있는 포켓CU MCP 서비스를 이달부터 운영하고 있다.",
+        "고객은 각 AI 플랫폼의 메뉴에서 포켓CU를 검색해 연결하면 취향에 맞는 상품 추천과 할인 행사 정보 등을 이용할 수 있다.",
+        "CU는 향후 AI 에이전트 피클과도 연동하는 등 서비스 제공 플랫폼을 확대하고 기능을 고도화할 계획이다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-27 08:35 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.27(일) 핵심 3줄\n\n편의점 CU, AI 플랫폼 연동 포켓CU MCP 서비스 도입\n\n① 편의점 CU는 챗GPT와 클로드, 카카오툴즈 등 인공지능 플랫폼에서 상품 추천과 재고 조회 등을 할 수 있는 포켓CU MCP 서비스를 이달부터 운영하고 있다.\n② 고객은 각 AI 플랫폼의 메뉴에서 포켓CU를 검색해 연결하면 취향에 맞는 상품 추천과 할인 행사 정보 등을 이용할 수 있다.\n③ CU는 향후 AI 에이전트 피클과도 연동하는 등 서비스 제공 플랫폼을 확대하고 기능을 고도화할 계획이다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-27 08:35 KST)\n원문: https://www.yna.co.kr/view/AKR20261227012000030\n제목: CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261227012000030",
+      "guid:https://www.yna.co.kr/view/akr20261227012000030",
+      "title:cu챗gpt클로드등ai연동상품추천부터재고조회까지"
+    ],
+    "ai_polished": true,
+    "score": 46.05,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261227-1848-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "AI accelerates cyberattacks while hackers use familiar tactics",
+    "facts": [
+      "Check Point Software reported that organizations faced an average of 2,332 weekly cyberattacks in November, which is a 16 percent increase from the previous year.",
+      "A total of 1,123 ransomware attacks were reported, marking the highest on record and a 54 percent increase from November 2025.",
+      "Hackers continue to exploit human weaknesses by using phishing emails, password leaks, and stolen credentials to enter IT systems."
+    ],
+    "source_name": "CNBC",
+    "article_title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "article_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "guid": "108577286",
+    "published_at": "2026-12-25T12:00:01+00:00",
+    "published_at_kst": "2026-12-25T21:00:01+09:00",
+    "card_image": "output/20261227-1848-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 27, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "AI accelerates cyberattacks while hackers use familiar tactics",
+      "facts": [
+        "Check Point Software reported that organizations faced an average of 2,332 weekly cyberattacks in November, which is a 16 percent increase from the previous year.",
+        "A total of 1,123 ransomware attacks were reported, marking the highest on record and a 54 percent increase from November 2025.",
+        "Hackers continue to exploit human weaknesses by using phishing emails, password leaks, and stolen credentials to enter IT systems."
+      ],
+      "source": "Source: CNBC (Dec 25, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "AI accelerates cyberattacks while hackers use familiar tactics\n\n• Check Point Software reported that organizations faced an average of…\n• A total of 1,123 ransomware attacks were reported, marking the…\n• Hackers continue to exploit human weaknesses by using phishing emails…",
+    "reply": "Source: CNBC (Dec 25, 2026)\nArticle: https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "guid:108577286",
+      "title:aiisacceleratingcyberattackstheplaybooklooksfamiliar"
+    ],
+    "ai_polished": true,
+    "score": 20.8,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

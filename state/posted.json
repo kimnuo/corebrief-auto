@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:14:48.660552+00:00",
+  "updated_at": "2026-12-27T09:48:14.286115+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -451,13 +451,43 @@
       ],
       "selected_at": "2026-12-27T02:14:48.660552+00:00",
       "bundle": "output/20261227-1114-bundle.json"
+    },
+    {
+      "run_id": "20261227-1848",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+      "headline": "편의점 CU, AI 플랫폼 연동 포켓CU MCP 서비스 도입",
+      "url": "https://www.yna.co.kr/view/AKR20261227012000030",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261227012000030",
+        "guid:https://www.yna.co.kr/view/akr20261227012000030",
+        "title:cu챗gpt클로드등ai연동상품추천부터재고조회까지"
+      ],
+      "selected_at": "2026-12-27T09:48:14.286115+00:00",
+      "bundle": "output/20261227-1848-bundle.json"
+    },
+    {
+      "run_id": "20261227-1848",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "headline": "AI accelerates cyberattacks while hackers use familiar tactics",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "guid:108577286",
+        "title:aiisacceleratingcyberattackstheplaybooklooksfamiliar"
+      ],
+      "selected_at": "2026-12-27T09:48:14.286115+00:00",
+      "bundle": "output/20261227-1848-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261227-1114",
-    "generated_at": "2026-12-27T02:14:48.660552+00:00",
-    "bundle": "output/20261227-1114-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261226038900002",
-    "gl_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    "run_id": "20261227-1848",
+    "generated_at": "2026-12-27T09:48:14.286115+00:00",
+    "bundle": "output/20261227-1848-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261227012000030",
+    "gl_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
   }
 }
