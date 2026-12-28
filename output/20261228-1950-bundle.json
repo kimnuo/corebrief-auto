@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261228-1950",
+  "generated_at": "2026-12-28T10:50:01.186213+00:00",
+  "generated_at_kst": "2026-12-28T19:50:01.186213+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "미국 대중국 반도체 수출 통제 강화 우려에 코스피 2% 하락 마감",
+    "facts": [
+      "28일 코스피 지수는 전장보다 107.34포인트 내린 5,139.09로 장을 마감했다.",
+      "삼성전자와 SK하이닉스 등 전기 전자 업종을 비롯해 대부분의 업종이 큰 폭으로 하락했다.",
+      "미국의 대중국 반도체 수출통제 강화법안의 발효가 유력해지면서 투자심리가 위축되었다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261228119651008",
+    "guid": "https://www.yna.co.kr/view/AKR20261228119651008",
+    "published_at": "2026-12-28T07:28:16+00:00",
+    "published_at_kst": "2026-12-28T16:28:16+09:00",
+    "card_image": "output/20261228-1950-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.28",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "미국 대중국 반도체 수출 통제 강화 우려에 코스피 2% 하락 마감",
+      "facts": [
+        "28일 코스피 지수는 전장보다 107.34포인트 내린 5,139.09로 장을 마감했다.",
+        "삼성전자와 SK하이닉스 등 전기 전자 업종을 비롯해 대부분의 업종이 큰 폭으로 하락했다.",
+        "미국의 대중국 반도체 수출통제 강화법안의 발효가 유력해지면서 투자심리가 위축되었다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-28 16:28 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.28(월) 핵심 3줄\n\n미국 대중국 반도체 수출 통제 강화 우려에 코스피 2% 하락 마감\n\n① 28일 코스피 지수는 전장보다 107.34포인트 내린 5,139.09로 장을 마감했다.\n② 삼성전자와 SK하이닉스 등 전기 전자 업종을 비롯해 대부분의 업종이 큰 폭으로 하락했다.\n③ 미국의 대중국 반도체 수출통제 강화법안의 발효가 유력해지면서 투자심리가 위축되었다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-28 16:28 KST)\n원문: https://www.yna.co.kr/view/AKR20261228119651008\n제목: 미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261228119651008",
+      "guid:https://www.yna.co.kr/view/akr20261228119651008",
+      "title:미중반도체전운에코스피2수출통제강화보복우려종합"
+    ],
+    "ai_polished": true,
+    "score": 52.04,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261228-1950-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "WORLD · POLICY",
+    "headline": "Trump Will Let Export Control Bill Become Law Without Signature",
+    "facts": [
+      "President Donald Trump stated he will not sign the U.S. export control bill on advanced artificial intelligence chips.",
+      "Trump announced he will allow the Export Controls Modernization Act of 2026 to become law without his signature.",
+      "If the president neither signs nor vetoes the legislation within 10 days of receiving it, the bill automatically becomes law."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Trump says he will let export-control bill become law without his signature",
+    "article_url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "guid": "108577525",
+    "published_at": "2026-12-27T22:58:31+00:00",
+    "published_at_kst": "2026-12-28T07:58:31+09:00",
+    "card_image": "output/20261228-1950-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 28, 2026",
+      "category": "WORLD · POLICY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Trump Will Let Export Control Bill Become Law Without Signature",
+      "facts": [
+        "President Donald Trump stated he will not sign the U.S. export control bill on advanced artificial intelligence chips.",
+        "Trump announced he will allow the Export Controls Modernization Act of 2026 to become law without his signature.",
+        "If the president neither signs nor vetoes the legislation within 10 days of receiving it, the bill automatically becomes law."
+      ],
+      "source": "Source: CNBC (Dec 28, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Trump Will Let Export Control Bill Become Law Without Signature\n\n• President Donald Trump stated he will not sign the U.S. export…\n• Trump announced he will allow the Export Controls Modernization Act of…\n• If the president neither signs nor vetoes the legislation within 10…",
+    "reply": "Source: CNBC (Dec 28, 2026)\nArticle: https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "guid:108577525",
+      "title:trumpsayshewillletexportcontrolbillbecomelawwithouthissignature"
+    ],
+    "ai_polished": true,
+    "score": 49.09,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

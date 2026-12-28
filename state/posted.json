@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T02:39:17.233781+00:00",
+  "updated_at": "2026-12-28T10:50:01.186213+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -571,13 +571,43 @@
       ],
       "selected_at": "2026-12-28T02:39:17.233781+00:00",
       "bundle": "output/20261228-1139-bundle.json"
+    },
+    {
+      "run_id": "20261228-1950",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)",
+      "headline": "미국 대중국 반도체 수출 통제 강화 우려에 코스피 2% 하락 마감",
+      "url": "https://www.yna.co.kr/view/AKR20261228119651008",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261228119651008",
+        "guid:https://www.yna.co.kr/view/akr20261228119651008",
+        "title:미중반도체전운에코스피2수출통제강화보복우려종합"
+      ],
+      "selected_at": "2026-12-28T10:50:01.186213+00:00",
+      "bundle": "output/20261228-1950-bundle.json"
+    },
+    {
+      "run_id": "20261228-1950",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "headline": "Trump Will Let Export Control Bill Become Law Without Signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "guid:108577525",
+        "title:trumpsayshewillletexportcontrolbillbecomelawwithouthissignature"
+      ],
+      "selected_at": "2026-12-28T10:50:01.186213+00:00",
+      "bundle": "output/20261228-1950-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261228-1139",
-    "generated_at": "2026-12-28T02:39:17.233781+00:00",
-    "bundle": "output/20261228-1139-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261228072300002",
-    "gl_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    "run_id": "20261228-1950",
+    "generated_at": "2026-12-28T10:50:01.186213+00:00",
+    "bundle": "output/20261228-1950-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261228119651008",
+    "gl_url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
   }
 }
