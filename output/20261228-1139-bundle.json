@@ -53,7 +53,23 @@
     "score": 59.04,
     "publish": {
       "threads": {
-        "state": "pending"
+        "state": "published",
+        "post_id": "18091129946324119",
+        "reply_post_id": "18670485208019877",
+        "permalink": "https://www.threads.com/@corebrief_kr/post/DhecyXvlDeX",
+        "image_url": "https://raw.githubusercontent.com/kimnuo/corebrief-auto/main/output/20261228-1139-kr.png",
+        "published_at": "2026-12-28T02:39:45.282322+00:00"
+      },
+      "instagram": {
+        "state": "published",
+        "media_id": "18005465031100263",
+        "creation_id": "17985309464931535",
+        "permalink": "https://www.instagram.com/p/Dhec00LCeIe/",
+        "image_url": "https://raw.githubusercontent.com/kimnuo/corebrief-auto/main/output/20261228-1139-kr.jpg",
+        "api_host": "graph.facebook.com",
+        "image_format": "jpg",
+        "caption_chars": 441,
+        "published_at": "2026-12-28T02:39:59.900051+00:00"
       }
     },
     "card_image_jpg": "output/20261228-1139-kr.jpg"
@@ -107,8 +123,12 @@
     "score": 59.35,
     "publish": {
       "x": {
-        "state": "pending"
+        "state": "skipped",
+        "reason": "missing X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET",
+        "note": "X API 무료 플랜은 게시 한도(월 약 500건, 변동 가능)와 앱 권한(Read and Write) 확인 필요",
+        "checked_at": "2026-12-28T02:39:59.900115+00:00"
       }
     }
-  }
+  },
+  "publish_checked_at": "2026-12-28T02:39:59.900122+00:00"
 }
