@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261229-0622",
+  "generated_at": "2026-12-28T21:22:03.064846+00:00",
+  "generated_at_kst": "2026-12-29T06:22:03.064846+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "세계 · 국제",
+    "headline": "미국 11월 상품 무역적자 1천627억달러로 사상 최대",
+    "facts": [
+      "미국의 11월 상품 무역적자는 전월보다 8.7% 증가한 1천627억달러로 집계돼 기존 최고치였던 지난해 3월 수치를 넘어섰다.",
+      "전체 상품 수입은 전월 대비 1.8% 늘어난 3천736억달러를 기록했다.",
+      "컴퓨터, 반도체, 통신장비 등 AI 인프라 구축 관련 자본재 수입은 5.2% 늘어난 1천815억달러로 사상 최대치를 기록했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "美 11월 상품 무역적자 사상 최대…AI 설비투자 영향",
+    "article_url": "https://www.yna.co.kr/view/AKR20261229005300072",
+    "guid": "https://www.yna.co.kr/view/AKR20261229005300072",
+    "published_at": "2026-12-28T18:40:55+00:00",
+    "published_at_kst": "2026-12-29T03:40:55+09:00",
+    "card_image": "output/20261229-0622-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.29",
+      "category": "세계 · 국제",
+      "kicker": "핵심 3줄 요약",
+      "headline": "미국 11월 상품 무역적자 1천627억달러로 사상 최대",
+      "facts": [
+        "미국의 11월 상품 무역적자는 전월보다 8.7% 증가한 1천627억달러로 집계돼 기존 최고치였던 지난해 3월 수치를 넘어섰다.",
+        "전체 상품 수입은 전월 대비 1.8% 늘어난 3천736억달러를 기록했다.",
+        "컴퓨터, 반도체, 통신장비 등 AI 인프라 구축 관련 자본재 수입은 5.2% 늘어난 1천815억달러로 사상 최대치를 기록했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-29 03:40 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.29(화) 핵심 3줄\n\n미국 11월 상품 무역적자 1천627억달러로 사상 최대\n\n① 미국의 11월 상품 무역적자는 전월보다 8.7% 증가한 1천627억달러로 집계돼 기존 최고치였던 지난해 3월 수치를 넘어섰다.\n② 전체 상품 수입은 전월 대비 1.8% 늘어난 3천736억달러를 기록했다.\n③ 컴퓨터, 반도체, 통신장비 등 AI 인프라 구축 관련 자본재 수입은 5.2% 늘어난 1천815억달러로 사상 최대치를 기록했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-29 03:40 KST)\n원문: https://www.yna.co.kr/view/AKR20261229005300072\n제목: 美 11월 상품 무역적자 사상 최대…AI 설비투자 영향\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261229005300072",
+      "guid:https://www.yna.co.kr/view/akr20261229005300072",
+      "title:11월상품무역적자사상최대ai설비투자영향"
+    ],
+    "ai_polished": true,
+    "score": 44.68,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261229-0622-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Lessons for AI startup founders competing with OpenAI and Anthropic",
+    "facts": [
+      "Ventures and tech executives shared lessons at TechCrunch Disrupt in October regarding AI startup competitiveness for 2027.",
+      "Startups such as Cursor, Cognition, Factory, and ElevenLabs succeeded despite operating in areas prioritized by major AI labs.",
+      "Rob Toews of Radical Ventures noted that coding companies and ElevenLabs achieved success through strong execution and teams."
+    ],
+    "source_name": "TechCrunch",
+    "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "guid": "https://techcrunch.com/?p=3202321",
+    "published_at": "2026-12-28T20:33:01+00:00",
+    "published_at_kst": "2026-12-29T05:33:01+09:00",
+    "card_image": "output/20261229-0622-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 29, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Lessons for AI startup founders competing with OpenAI and Anthropic",
+      "facts": [
+        "Ventures and tech executives shared lessons at TechCrunch Disrupt in October regarding AI startup competitiveness for 2027.",
+        "Startups such as Cursor, Cognition, Factory, and ElevenLabs succeeded despite operating in areas prioritized by major AI labs.",
+        "Rob Toews of Radical Ventures noted that coding companies and ElevenLabs achieved success through strong execution and teams."
+      ],
+      "source": "Source: TechCrunch (Dec 29, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Lessons for AI startup founders competing with OpenAI and Anthropic\n\n• Ventures and tech executives shared lessons at TechCrunch Disrupt in…\n• Startups such as Cursor, Cognition, Factory, and ElevenLabs succeeded…\n• Rob Toews of Radical Ventures noted that coding companies and…",
+    "reply": "Source: TechCrunch (Dec 29, 2026)\nArticle: https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "guid:https://techcrunch.com/?p=3202321",
+      "title:whenopenaishipsyourroadmap5lessonsforaifoundersin2027"
+    ],
+    "ai_polished": true,
+    "score": 44.78,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
