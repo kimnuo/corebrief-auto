@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:15:55.568015+00:00",
+  "updated_at": "2026-12-28T00:14:00.741393+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -511,13 +511,43 @@
       ],
       "selected_at": "2026-12-27T17:15:55.568015+00:00",
       "bundle": "output/20261228-0215-bundle.json"
+    },
+    {
+      "run_id": "20261228-0914",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+      "headline": "한국은행, 내년 통화신용정책 운영방향 공개",
+      "url": "https://www.yna.co.kr/view/AKR20261226048700002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261226048700002",
+        "guid:https://www.yna.co.kr/view/akr20261226048700002",
+        "title:한은내년물가성장금융안정종합고려해기준금리결정"
+      ],
+      "selected_at": "2026-12-28T00:14:00.741393+00:00",
+      "bundle": "output/20261228-0914-bundle.json"
+    },
+    {
+      "run_id": "20261228-0914",
+      "platform": "gl",
+      "source": "TechCrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "headline": "Trump warns congressional Republicans about chip export controls",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "keys": [
+        "url:https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+        "guid:https://techcrunch.com/?p=3203733",
+        "title:trumpwarnsrepublicansthatchipexportbillwouldmakeattackontaiwaninevitable"
+      ],
+      "selected_at": "2026-12-28T00:14:00.741393+00:00",
+      "bundle": "output/20261228-0914-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261228-0215",
-    "generated_at": "2026-12-27T17:15:55.568015+00:00",
-    "bundle": "output/20261228-0215-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261226045300002",
-    "gl_url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+    "run_id": "20261228-0914",
+    "generated_at": "2026-12-28T00:14:00.741393+00:00",
+    "bundle": "output/20261228-0914-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261226048700002",
+    "gl_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
   }
 }
