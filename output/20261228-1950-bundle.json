@@ -53,7 +53,20 @@
     "score": 52.04,
     "publish": {
       "threads": {
-        "state": "pending"
+        "state": "error",
+        "error": "Threads API HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18050394353649432 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"ATaVpryHzWWAleHnqCBfasQ\"}}",
+        "failed_at": "2026-12-28T10:50:13.114637+00:00"
+      },
+      "instagram": {
+        "state": "published",
+        "media_id": "17969757489248980",
+        "creation_id": "17985381983931535",
+        "permalink": "https://www.instagram.com/p/DhfU9BLHIMO/",
+        "image_url": "https://raw.githubusercontent.com/kimnuo/corebrief-auto/main/output/20261228-1950-kr.jpg",
+        "api_host": "graph.facebook.com",
+        "image_format": "jpg",
+        "caption_chars": 453,
+        "published_at": "2026-12-28T10:50:23.449959+00:00"
       }
     },
     "card_image_jpg": "output/20261228-1950-kr.jpg"
@@ -107,8 +120,12 @@
     "score": 49.09,
     "publish": {
       "x": {
-        "state": "pending"
+        "state": "skipped",
+        "reason": "missing X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_TOKEN_SECRET",
+        "note": "X API 무료 플랜은 게시 한도(월 약 500건, 변동 가능)와 앱 권한(Read and Write) 확인 필요",
+        "checked_at": "2026-12-28T10:50:23.450019+00:00"
       }
     }
-  }
+  },
+  "publish_checked_at": "2026-12-28T10:50:23.450058+00:00"
 }
