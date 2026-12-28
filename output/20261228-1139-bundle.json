@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261228-1139",
+  "generated_at": "2026-12-28T02:39:17.233781+00:00",
+  "generated_at_kst": "2026-12-28T11:39:17.233781+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "산업 · 기업",
+    "headline": "케이뱅크, 서울 구로구에 AI 전용 데이터센터 신설",
+    "facts": [
+      "케이뱅크는 서울 구로구에 AI 전용 데이터센터를 신설했다고 28일 밝혔다.",
+      "구로 AI 데이터센터는 기존 목동 데이터센터와 분리되어 AI 서비스에 특화된 인프라로 운영된다.",
+      "케이뱅크는 AI 연산 자원을 통합 관리하기 위한 그래픽처리장치(GPU) 플랫폼을 구축했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "케이뱅크, 구로구 AI 데이터센터 신설…GPU 플랫폼 구축도",
+    "article_url": "https://www.yna.co.kr/view/AKR20261228072300002",
+    "guid": "https://www.yna.co.kr/view/AKR20261228072300002",
+    "published_at": "2026-12-28T02:20:10+00:00",
+    "published_at_kst": "2026-12-28T11:20:10+09:00",
+    "card_image": "output/20261228-1139-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.28",
+      "category": "산업 · 기업",
+      "kicker": "핵심 3줄 요약",
+      "headline": "케이뱅크, 서울 구로구에 AI 전용 데이터센터 신설",
+      "facts": [
+        "케이뱅크는 서울 구로구에 AI 전용 데이터센터를 신설했다고 28일 밝혔다.",
+        "구로 AI 데이터센터는 기존 목동 데이터센터와 분리되어 AI 서비스에 특화된 인프라로 운영된다.",
+        "케이뱅크는 AI 연산 자원을 통합 관리하기 위한 그래픽처리장치(GPU) 플랫폼을 구축했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-28 11:20 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.28(월) 핵심 3줄\n\n케이뱅크, 서울 구로구에 AI 전용 데이터센터 신설\n\n① 케이뱅크는 서울 구로구에 AI 전용 데이터센터를 신설했다고 28일 밝혔다.\n② 구로 AI 데이터센터는 기존 목동 데이터센터와 분리되어 AI 서비스에 특화된 인프라로 운영된다.\n③ 케이뱅크는 AI 연산 자원을 통합 관리하기 위한 그래픽처리장치(GPU) 플랫폼을 구축했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-28 11:20 KST)\n원문: https://www.yna.co.kr/view/AKR20261228072300002\n제목: 케이뱅크, 구로구 AI 데이터센터 신설…GPU 플랫폼 구축도\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261228072300002",
+      "guid:https://www.yna.co.kr/view/akr20261228072300002",
+      "title:케이뱅크구로구ai데이터센터신설gpu플랫폼구축도"
+    ],
+    "ai_polished": true,
+    "score": 59.04,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261228-1139-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Trump Refuses to Sign AI Chip Export Bill",
+    "facts": [
+      "US President Donald Trump stated he will not sign a bill imposing tighter limits on AI chip exports because it is unnecessary and harms US-China relations.",
+      "Trump announced he will allow the legislation to move forward without his signature despite previously stating earlier in the week that he would sign it.",
+      "The Export Controls Modernization Act passed unanimously in Congress to restrict semiconductor chip manufacturing equipment sales to China and other adversaries."
+    ],
+    "source_name": "BBC",
+    "article_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "article_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "guid": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0",
+    "published_at": "2026-12-27T22:57:46+00:00",
+    "published_at_kst": "2026-12-28T07:57:46+09:00",
+    "card_image": "output/20261228-1139-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 28, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Trump Refuses to Sign AI Chip Export Bill",
+      "facts": [
+        "US President Donald Trump stated he will not sign a bill imposing tighter limits on AI chip exports because it is unnecessary and harms US-China relations.",
+        "Trump announced he will allow the legislation to move forward without his signature despite previously stating earlier in the week that he would sign it.",
+        "The Export Controls Modernization Act passed unanimously in Congress to restrict semiconductor chip manufacturing equipment sales to China and other adversaries."
+      ],
+      "source": "Source: BBC (Dec 28, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Trump Refuses to Sign AI Chip Export Bill\n\n• US President Donald Trump stated he will not sign a bill imposing tighter…\n• Trump announced he will allow the legislation to move forward without his…\n• The Export Controls Modernization Act passed unanimously in Congress to restrict…",
+    "reply": "Source: BBC (Dec 28, 2026)\nArticle: https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "guid:https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0",
+      "title:trumpsayshewillnotsignbillthatputstightlimitsonaichipexports"
+    ],
+    "ai_polished": true,
+    "score": 59.35,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
