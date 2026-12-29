@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261229-1333",
+  "generated_at": "2026-12-29T04:33:29.380136+00:00",
+  "generated_at_kst": "2026-12-29T13:33:29.380136+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "AI · 테크",
+    "headline": "네이버 D2SF, 피지컬 AI 스타트업 오픈그래프랩스 등에 신규 투자",
+    "facts": [
+      "네이버 스타트업 투자 조직 D2SF가 피지컬 AI 데이터 기업 오픈그래프랩스와 업무 자동화 기업 리추얼리에 신규 투자했다.",
+      "오픈그래프랩스는 자체 제작한 촉각 장갑과 카메라로 로봇 학습용 데이터를 수집하는 기술을 개발했다.",
+      "리추얼리는 컴퓨터 운영체제에서 업무 처리 과정을 분석해 자동화 우선순위를 정하는 제품을 개발하고 있다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "네이버 D2SF, 피지컬 AI 스타트업 '오픈그래프랩스'에 투자",
+    "article_url": "https://www.yna.co.kr/view/AKR20261229067300017",
+    "guid": "https://www.yna.co.kr/view/AKR20261229067300017",
+    "published_at": "2026-12-29T01:42:49+00:00",
+    "published_at_kst": "2026-12-29T10:42:49+09:00",
+    "card_image": "output/20261229-1333-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.29",
+      "category": "AI · 테크",
+      "kicker": "핵심 3줄 요약",
+      "headline": "네이버 D2SF, 피지컬 AI 스타트업 오픈그래프랩스 등에 신규 투자",
+      "facts": [
+        "네이버 스타트업 투자 조직 D2SF가 피지컬 AI 데이터 기업 오픈그래프랩스와 업무 자동화 기업 리추얼리에 신규 투자했다.",
+        "오픈그래프랩스는 자체 제작한 촉각 장갑과 카메라로 로봇 학습용 데이터를 수집하는 기술을 개발했다.",
+        "리추얼리는 컴퓨터 운영체제에서 업무 처리 과정을 분석해 자동화 우선순위를 정하는 제품을 개발하고 있다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-29 10:42 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.29(화) 핵심 3줄\n\n네이버 D2SF, 피지컬 AI 스타트업 오픈그래프랩스 등에 신규 투자\n\n① 네이버 스타트업 투자 조직 D2SF가 피지컬 AI 데이터 기업 오픈그래프랩스와 업무 자동화 기업 리추얼리에 신규 투자했다.\n② 오픈그래프랩스는 자체 제작한 촉각 장갑과 카메라로 로봇 학습용 데이터를 수집하는 기술을 개발했다.\n③ 리추얼리는 컴퓨터 운영체제에서 업무 처리 과정을 분석해 자동화 우선순위를 정하는 제품을 개발하고 있다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-29 10:42 KST)\n원문: https://www.yna.co.kr/view/AKR20261229067300017\n제목: 네이버 D2SF, 피지컬 AI 스타트업 '오픈그래프랩스'에 투자\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261229067300017",
+      "guid:https://www.yna.co.kr/view/akr20261229067300017",
+      "title:네이버d2sf피지컬ai스타트업오픈그래프랩스에투자"
+    ],
+    "ai_polished": true,
+    "score": 52.66,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261229-1333-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "MARKETS · ECONOMY",
+    "headline": "Trump Calls Federal Reserve Most Dangerous Enemy Amid Rate Demands",
+    "facts": [
+      "U.S. President Donald Trump described the Federal Reserve as the country's most dangerous enemy while demanding lower interest rates.",
+      "The Fed raised its benchmark interest rate by 25 basis points at its meeting on Dec. 9 to a range of 4 percent to 4.25 percent.",
+      "Fed Chairman Kevin Warsh defended the rate decision by stating that inflation remained above the 2 percent target at 3.7 percent in November."
+    ],
+    "source_name": "CNBC",
+    "article_title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "article_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "guid": "108577541",
+    "published_at": "2026-12-28T14:33:25+00:00",
+    "published_at_kst": "2026-12-28T23:33:25+09:00",
+    "card_image": "output/20261229-1333-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 29, 2026",
+      "category": "MARKETS · ECONOMY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Trump Calls Federal Reserve Most Dangerous Enemy Amid Rate Demands",
+      "facts": [
+        "U.S. President Donald Trump described the Federal Reserve as the country's most dangerous enemy while demanding lower interest rates.",
+        "The Fed raised its benchmark interest rate by 25 basis points at its meeting on Dec. 9 to a range of 4 percent to 4.25 percent.",
+        "Fed Chairman Kevin Warsh defended the rate decision by stating that inflation remained above the 2 percent target at 3.7 percent in November."
+      ],
+      "source": "Source: CNBC (Dec 28, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Trump Calls Federal Reserve Most Dangerous Enemy Amid Rate Demands\n\n• U.S. President Donald Trump described the Federal Reserve as the…\n• The Fed raised its benchmark interest rate by 25 basis points at its…\n• Fed Chairman Kevin Warsh defended the rate decision by stating that…",
+    "reply": "Source: CNBC (Dec 28, 2026)\nArticle: https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "guid:108577541",
+      "title:thefederalreserveisthemostdangerousenemyoftheustrumpsayscallingforlowerrates"
+    ],
+    "ai_polished": true,
+    "score": 34.43,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
