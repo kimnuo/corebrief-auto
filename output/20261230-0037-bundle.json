@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261230-0037",
+  "generated_at": "2026-12-29T15:37:09.466963+00:00",
+  "generated_at_kst": "2026-12-30T00:37:09.466963+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "사회 · 정책",
+    "headline": "관세청, 수출입 실적 조작 등 4천666억원 규모 무역범죄 적발",
+    "facts": [
+      "관세청은 올해 수출입 실적 조작 등을 통한 무역 기반 재정 금융 범죄 총 4천666억원 규모를 적발했다고 29일 밝혔다.",
+      "적발된 금액 중 2천639억원은 지난 9월 TBFC 특별수사단 출범 이후 넉 달간 집중 단속을 벌여 적발한 것이다.",
+      "유형별 적발 규모는 보조금 부정수급 1천958억원, 자본시장 교란 1천735억원, 정책 무역금융 편취 807억원, 공공 조달 부정 납품 166억원 순이었다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "수출입 조작해 매출 부풀리고 대출도…무역범죄 4천666억원 적발",
+    "article_url": "https://www.yna.co.kr/view/AKR20261229085300002",
+    "guid": "https://www.yna.co.kr/view/AKR20261229085300002",
+    "published_at": "2026-12-29T06:00:02+00:00",
+    "published_at_kst": "2026-12-29T15:00:02+09:00",
+    "card_image": "output/20261230-0037-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.30",
+      "category": "사회 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "관세청, 수출입 실적 조작 등 4천666억원 규모 무역범죄 적발",
+      "facts": [
+        "관세청은 올해 수출입 실적 조작 등을 통한 무역 기반 재정 금융 범죄 총 4천666억원 규모를 적발했다고 29일 밝혔다.",
+        "적발된 금액 중 2천639억원은 지난 9월 TBFC 특별수사단 출범 이후 넉 달간 집중 단속을 벌여 적발한 것이다.",
+        "유형별 적발 규모는 보조금 부정수급 1천958억원, 자본시장 교란 1천735억원, 정책 무역금융 편취 807억원, 공공 조달 부정 납품 166억원 순이었다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-29 15:00 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.30(수) 핵심 3줄\n\n관세청, 수출입 실적 조작 등 4천666억원 규모 무역범죄 적발\n\n① 관세청은 올해 수출입 실적 조작 등을 통한 무역 기반 재정 금융 범죄 총 4천666억원 규모를 적발했다고 29일 밝혔다.\n② 적발된 금액 중 2천639억원은 지난 9월 TBFC 특별수사단 출범 이후 넉 달간 집중 단속을 벌여 적발한 것이다.\n③ 유형별 적발 규모는 보조금 부정수급 1천958억원, 자본시장 교란 1천735억원, 정책 무역금융 편취 807억원, 공공 조달 부정 납품 166억원 순이었다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-29 15:00 KST)\n원문: https://www.yna.co.kr/view/AKR20261229085300002\n제목: 수출입 조작해 매출 부풀리고 대출도…무역범죄 4천666억원 적발\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261229085300002",
+      "guid:https://www.yna.co.kr/view/akr20261229085300002",
+      "title:수출입조작해매출부풀리고대출도무역범죄4천666억원적발"
+    ],
+    "ai_polished": true,
+    "score": 44.14,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261230-0037-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "A Turbulent 2026 Defined by AI Bets and Oil Shocks",
+    "facts": [
+      "Wall Street tested artificial intelligence conviction as Nvidia experienced a leadership crisis and certain chipmaking peers more than double in value.",
+      "SpaceX and Anthropic set records for initial public offerings in June and November respectively during 2026.",
+      "The Iran war beginning in late February disrupted vital routes for global energy supplies."
+    ],
+    "source_name": "CNBC",
+    "article_title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "article_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+    "guid": "108572465",
+    "published_at": "2026-12-28T17:31:11+00:00",
+    "published_at_kst": "2026-12-29T02:31:11+09:00",
+    "card_image": "output/20261230-0037-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 30, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "A Turbulent 2026 Defined by AI Bets and Oil Shocks",
+      "facts": [
+        "Wall Street tested artificial intelligence conviction as Nvidia experienced a leadership crisis and certain chipmaking peers more than double in value.",
+        "SpaceX and Anthropic set records for initial public offerings in June and November respectively during 2026.",
+        "The Iran war beginning in late February disrupted vital routes for global energy supplies."
+      ],
+      "source": "Source: CNBC (Dec 29, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "A Turbulent 2026 Defined by AI Bets and Oil Shocks\n\n• Wall Street tested artificial intelligence conviction as Nvidia…\n• SpaceX and Anthropic set records for initial public offerings in June and…\n• The Iran war beginning in late February disrupted vital routes for global…",
+    "reply": "Source: CNBC (Dec 29, 2026)\nArticle: https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "guid:108572465",
+      "title:fromaibetstooilshocksturbulent2026insixcharts"
+    ],
+    "ai_polished": true,
+    "score": 31.59,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
