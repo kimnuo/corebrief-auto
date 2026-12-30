@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261230-2352",
+  "generated_at": "2026-12-30T14:52:59.481607+00:00",
+  "generated_at_kst": "2026-12-30T23:52:59.481607+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "AI · 테크",
+    "headline": "정부, 내년 GPU 3만3천장 배분…올해보다 3.7배 확대",
+    "facts": [
+      "정부가 내년 인공지능 개발과 산업계 AI 전환을 지원하기 위해 첨단 그래픽처리장치 3만3천장 규모의 연산 자원을 배분한다.",
+      "과학기술정보통신부는 30일 제17회 과학기술관계장관회의에서 국가 AI 혁신 가속화를 위한 정부 GPU 배분계획을 심의·의결했다.",
+      "중소기업과 스타트업의 GPU 이용료를 약 38% 낮추고 지원 대상도 중견기업까지 확대한다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "정부, 내년 GPU 3만3천장 배분…올해보다 3.7배 확대",
+    "article_url": "https://www.yna.co.kr/view/AKR20261230078100017",
+    "guid": "https://www.yna.co.kr/view/AKR20261230078100017",
+    "published_at": "2026-12-30T07:00:14+00:00",
+    "published_at_kst": "2026-12-30T16:00:14+09:00",
+    "card_image": "output/20261230-2352-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.30",
+      "category": "AI · 테크",
+      "kicker": "핵심 3줄 요약",
+      "headline": "정부, 내년 GPU 3만3천장 배분…올해보다 3.7배 확대",
+      "facts": [
+        "정부가 내년 인공지능 개발과 산업계 AI 전환을 지원하기 위해 첨단 그래픽처리장치 3만3천장 규모의 연산 자원을 배분한다.",
+        "과학기술정보통신부는 30일 제17회 과학기술관계장관회의에서 국가 AI 혁신 가속화를 위한 정부 GPU 배분계획을 심의·의결했다.",
+        "중소기업과 스타트업의 GPU 이용료를 약 38% 낮추고 지원 대상도 중견기업까지 확대한다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-30 16:00 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.30(수) 핵심 3줄\n\n정부, 내년 GPU 3만3천장 배분…올해보다 3.7배 확대\n\n① 정부가 내년 인공지능 개발과 산업계 AI 전환을 지원하기 위해 첨단 그래픽처리장치 3만3천장 규모의 연산 자원을 배분한다.\n② 과학기술정보통신부는 30일 제17회 과학기술관계장관회의에서 국가 AI 혁신 가속화를 위한 정부 GPU 배분계획을 심의·의결했다.\n③ 중소기업과 스타트업의 GPU 이용료를 약 38% 낮추고 지원 대상도 중견기업까지 확대한다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-30 16:00 KST)\n원문: https://www.yna.co.kr/view/AKR20261230078100017\n제목: 정부, 내년 GPU 3만3천장 배분…올해보다 3.7배 확대\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261230078100017",
+      "guid:https://www.yna.co.kr/view/akr20261230078100017",
+      "title:정부내년gpu3만3천장배분올해보다37배확대"
+    ],
+    "ai_polished": true,
+    "score": 42.4,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261230-2352-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Google Reports Theft of Gemini AI Model Code in Cyber Breach",
+    "facts": [
+      "Alphabet said an attacker stole code from versions of two Google Gemini models by breaking into a cloud testing environment.",
+      "The hacker exploited an employee credential vulnerability on December 24 and 25 to access the code.",
+      "Google stated there are no signs of model tampering or unauthorized access to customer and training data."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "article_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "guid": "108578730",
+    "published_at": "2026-12-29T21:08:46+00:00",
+    "published_at_kst": "2026-12-30T06:08:46+09:00",
+    "card_image": "output/20261230-2352-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 30, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Google Reports Theft of Gemini AI Model Code in Cyber Breach",
+      "facts": [
+        "Alphabet said an attacker stole code from versions of two Google Gemini models by breaking into a cloud testing environment.",
+        "The hacker exploited an employee credential vulnerability on December 24 and 25 to access the code.",
+        "Google stated there are no signs of model tampering or unauthorized access to customer and training data."
+      ],
+      "source": "Source: CNBC (Dec 30, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Google Reports Theft of Gemini AI Model Code in Cyber Breach\n\n• Alphabet said an attacker stole code from versions of two Google Gemini…\n• The hacker exploited an employee credential vulnerability on December…\n• Google stated there are no signs of model tampering or unauthorized…",
+    "reply": "Source: CNBC (Dec 30, 2026)\nArticle: https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "guid:108578730",
+      "title:googlesaysattackerstolecodeofgeminiaimodelsincyberbreach"
+    ],
+    "ai_polished": true,
+    "score": 38.74,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
