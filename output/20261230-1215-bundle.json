@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261230-1215",
+  "generated_at": "2026-12-30T03:15:27.713117+00:00",
+  "generated_at_kst": "2026-12-30T12:15:27.713117+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "11월 소매판매와 설비투자 두 달 연속 감소",
+    "facts": [
+      "고물가와 고금리 등의 여파로 11월 소매판매가 두 달 연속 감소했다.",
+      "전산업생산지수는 전월보다 0.6% 증가했으나 광공업 생산은 0.2% 감소했다.",
+      "설비투자는 두 달 연속 감소세를 기록했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "고물가·고금리에 얼어붙은 소비…설비투자도 두달째 감소(종합2보)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261230017853002",
+    "guid": "https://www.yna.co.kr/view/AKR20261230017853002",
+    "published_at": "2026-12-30T01:41:03+00:00",
+    "published_at_kst": "2026-12-30T10:41:03+09:00",
+    "card_image": "output/20261230-1215-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.30",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "11월 소매판매와 설비투자 두 달 연속 감소",
+      "facts": [
+        "고물가와 고금리 등의 여파로 11월 소매판매가 두 달 연속 감소했다.",
+        "전산업생산지수는 전월보다 0.6% 증가했으나 광공업 생산은 0.2% 감소했다.",
+        "설비투자는 두 달 연속 감소세를 기록했다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-30 10:41 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.30(수) 핵심 3줄\n\n11월 소매판매와 설비투자 두 달 연속 감소\n\n① 고물가와 고금리 등의 여파로 11월 소매판매가 두 달 연속 감소했다.\n② 전산업생산지수는 전월보다 0.6% 증가했으나 광공업 생산은 0.2% 감소했다.\n③ 설비투자는 두 달 연속 감소세를 기록했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-30 10:41 KST)\n원문: https://www.yna.co.kr/view/AKR20261230017853002\n제목: 고물가·고금리에 얼어붙은 소비…설비투자도 두달째 감소(종합2보)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261230017853002",
+      "guid:https://www.yna.co.kr/view/akr20261230017853002",
+      "title:고물가고금리에얼어붙은소비설비투자도두달째감소종합2보"
+    ],
+    "ai_polished": true,
+    "score": 43.62,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261230-1215-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Nvidia investment activity in AI startups since 2023",
+    "facts": [
+      "Nvidia participated in 54 investment deals in 2024, 67 venture capital deals in 2025, and 139 investment deals in 2026 according to PitchBook data.",
+      "Nvidia backed OpenAI for the first time in October 2024 by reportedly writing a 100 million dollar check in a 6.6 billion dollar round.",
+      "Nvidia stock declined about 40 percent from its peak in October to the end of 2026 following news regarding CEO Jensen Huang."
+    ],
+    "source_name": "TechCrunch",
+    "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "guid": "https://techcrunch.com/?p=2942343",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "published_at_kst": "2026-12-30T01:05:00+09:00",
+    "card_image": "output/20261230-1215-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 30, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Nvidia investment activity in AI startups since 2023",
+      "facts": [
+        "Nvidia participated in 54 investment deals in 2024, 67 venture capital deals in 2025, and 139 investment deals in 2026 according to PitchBook data.",
+        "Nvidia backed OpenAI for the first time in October 2024 by reportedly writing a 100 million dollar check in a 6.6 billion dollar round.",
+        "Nvidia stock declined about 40 percent from its peak in October to the end of 2026 following news regarding CEO Jensen Huang."
+      ],
+      "source": "Source: TechCrunch (Dec 30, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Nvidia investment activity in AI startups since 2023\n\n• Nvidia participated in 54 investment deals in 2024, 67 venture capital…\n• Nvidia backed OpenAI for the first time in October 2024 by reportedly…\n• Nvidia stock declined about 40 percent from its peak in October to the end…",
+    "reply": "Source: TechCrunch (Dec 30, 2026)\nArticle: https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "guid:https://techcrunch.com/?p=2942343",
+      "title:nvidiasbiggeststartupbetssince2023fromailabstorobots"
+    ],
+    "ai_polished": true,
+    "score": 51.72,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
