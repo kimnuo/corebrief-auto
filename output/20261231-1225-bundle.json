@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20261231-1225",
+  "generated_at": "2026-12-31T03:25:06.105318+00:00",
+  "generated_at_kst": "2026-12-31T12:25:06.105318+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "대신증권, 연초 코스피 반등 여부는 반도체 실적과 미중 갈등에 달렸다고 전망",
+    "facts": [
+      "대신증권은 새해 초 코스피의 반등 여부가 반도체 실적 회복 기대와 미중 반도체 갈등 향방에 달렸다고 31일 밝혔다.",
+      "삼성전자와 SK하이닉스 중국 공장의 미국산 장비 반입 허가가 31일 만료되며 미국의 대중국 반도체 수출 통제 강화 법안이 1월 1일 법률로 성립될 예정이다.",
+      "반도체 업황 의구심을 덜어줄 지표로 한국의 12월 수출과 삼성전자의 4분기 잠정실적이 제시됐다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
+    "article_url": "https://www.yna.co.kr/view/AKR20261231025000008",
+    "guid": "https://www.yna.co.kr/view/AKR20261231025000008",
+    "published_at": "2026-12-30T23:34:09+00:00",
+    "published_at_kst": "2026-12-31T08:34:09+09:00",
+    "card_image": "output/20261231-1225-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2026.12.31",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "대신증권, 연초 코스피 반등 여부는 반도체 실적과 미중 갈등에 달렸다고 전망",
+      "facts": [
+        "대신증권은 새해 초 코스피의 반등 여부가 반도체 실적 회복 기대와 미중 반도체 갈등 향방에 달렸다고 31일 밝혔다.",
+        "삼성전자와 SK하이닉스 중국 공장의 미국산 장비 반입 허가가 31일 만료되며 미국의 대중국 반도체 수출 통제 강화 법안이 1월 1일 법률로 성립될 예정이다.",
+        "반도체 업황 의구심을 덜어줄 지표로 한국의 12월 수출과 삼성전자의 4분기 잠정실적이 제시됐다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-31 08:34 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 12.31(목) 핵심 3줄\n\n대신증권, 연초 코스피 반등 여부는 반도체 실적과 미중 갈등에 달렸다고 전망\n\n① 대신증권은 새해 초 코스피의 반등 여부가 반도체 실적 회복 기대와 미중 반도체 갈등 향방에 달렸다고 31일 밝혔다.\n② 삼성전자와 SK하이닉스 중국 공장의 미국산 장비 반입 허가가 31일 만료되며 미국의 대중국 반도체 수출 통제 강화 법안이 1월 1일 법률로 성립될 예정이다.\n③ 반도체 업황 의구심을 덜어줄 지표로 한국의 12월 수출과 삼성전자의 4분기 잠정실적이 제시됐다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-31 08:34 KST)\n원문: https://www.yna.co.kr/view/AKR20261231025000008\n제목: \"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261231025000008",
+      "guid:https://www.yna.co.kr/view/akr20261231025000008",
+      "title:연초코스피반도체실적미중갈등이첫시험대"
+    ],
+    "ai_polished": true,
+    "score": 46.51,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20261231-1225-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "Oracle arranges to borrow up to $15.7 billion from Broadcom",
+    "facts": [
+      "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI custom Jalapeño chips according to a report.",
+      "Oracle could purchase the chips and lease them to OpenAI under the arrangement.",
+      "OpenAI and Broadcom unveiled the Jalapeño custom AI chip designed for inference in June."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "article_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "guid": "108578969",
+    "published_at": "2026-12-30T13:33:31+00:00",
+    "published_at_kst": "2026-12-30T22:33:31+09:00",
+    "card_image": "output/20261231-1225-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "DEC 31, 2026",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Oracle arranges to borrow up to $15.7 billion from Broadcom",
+      "facts": [
+        "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI custom Jalapeño chips according to a report.",
+        "Oracle could purchase the chips and lease them to OpenAI under the arrangement.",
+        "OpenAI and Broadcom unveiled the Jalapeño custom AI chip designed for inference in June."
+      ],
+      "source": "Source: CNBC (Dec 30, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Oracle arranges to borrow up to $15.7 billion from Broadcom\n\n• Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy…\n• Oracle could purchase the chips and lease them to OpenAI under the…\n• OpenAI and Broadcom unveiled the Jalapeño custom AI chip designed for…",
+    "reply": "Source: CNBC (Dec 30, 2026)\nArticle: https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "guid:108578969",
+      "title:oraclelinesupto157billionfrombroadcomforopenaichipsreportsays"
+    ],
+    "ai_polished": true,
+    "score": 34.82,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T14:52:59.481607+00:00",
+  "updated_at": "2026-12-31T03:25:06.105318+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -751,13 +751,43 @@
       ],
       "selected_at": "2026-12-30T14:52:59.481607+00:00",
       "bundle": "output/20261230-2352-bundle.json"
+    },
+    {
+      "run_id": "20261231-1225",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
+      "headline": "대신증권, 연초 코스피 반등 여부는 반도체 실적과 미중 갈등에 달렸다고 전망",
+      "url": "https://www.yna.co.kr/view/AKR20261231025000008",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261231025000008",
+        "guid:https://www.yna.co.kr/view/akr20261231025000008",
+        "title:연초코스피반도체실적미중갈등이첫시험대"
+      ],
+      "selected_at": "2026-12-31T03:25:06.105318+00:00",
+      "bundle": "output/20261231-1225-bundle.json"
+    },
+    {
+      "run_id": "20261231-1225",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "headline": "Oracle arranges to borrow up to $15.7 billion from Broadcom",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "guid:108578969",
+        "title:oraclelinesupto157billionfrombroadcomforopenaichipsreportsays"
+      ],
+      "selected_at": "2026-12-31T03:25:06.105318+00:00",
+      "bundle": "output/20261231-1225-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261230-2352",
-    "generated_at": "2026-12-30T14:52:59.481607+00:00",
-    "bundle": "output/20261230-2352-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261230078100017",
-    "gl_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    "run_id": "20261231-1225",
+    "generated_at": "2026-12-31T03:25:06.105318+00:00",
+    "bundle": "output/20261231-1225-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261231025000008",
+    "gl_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
   }
 }
