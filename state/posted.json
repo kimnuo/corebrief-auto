@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T03:25:06.105318+00:00",
+  "updated_at": "2026-12-31T15:03:31.380496+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -781,13 +781,43 @@
       ],
       "selected_at": "2026-12-31T03:25:06.105318+00:00",
       "bundle": "output/20261231-1225-bundle.json"
+    },
+    {
+      "run_id": "20270101-0003",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "'공기관 3% 청년 의무고용' 법안, 일몰 3시간전 국무회의 통과(종합)",
+      "headline": "공공기관 청년 의무고용 법안 등 5건 국무회의 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261231160951001",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261231160951001",
+        "guid:https://www.yna.co.kr/view/akr20261231160951001",
+        "title:공기관3청년의무고용법안일몰3시간전국무회의통과종합"
+      ],
+      "selected_at": "2026-12-31T15:03:31.380496+00:00",
+      "bundle": "output/20270101-0003-bundle.json"
+    },
+    {
+      "run_id": "20270101-0003",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "guid:108579446",
+        "title:copperpricessurgeastrumpputs15tariffonrefinedproduct"
+      ],
+      "selected_at": "2026-12-31T15:03:31.380496+00:00",
+      "bundle": "output/20270101-0003-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20261231-1225",
-    "generated_at": "2026-12-31T03:25:06.105318+00:00",
-    "bundle": "output/20261231-1225-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261231025000008",
-    "gl_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    "run_id": "20270101-0003",
+    "generated_at": "2026-12-31T15:03:31.380496+00:00",
+    "bundle": "output/20270101-0003-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261231160951001",
+    "gl_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
   }
 }

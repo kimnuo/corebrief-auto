@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20270101-0003",
+  "generated_at": "2026-12-31T15:03:31.380496+00:00",
+  "generated_at_kst": "2027-01-01T00:03:31.380496+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "정치 · 정책",
+    "headline": "공공기관 청년 의무고용 법안 등 5건 국무회의 통과",
+    "facts": [
+      "정부는 임시국무회의를 열어 청년고용촉진법과 예금자보호법 및 지방세기본법 등 법률안 5건을 심의 및 의결했다.",
+      "청년고용촉진법은 공공기관과 지방공기업이 매년 정원의 3퍼센트 이상을 청년으로 고용할 의무를 규정하고 있다.",
+      "지방세기본법 등 일몰법안이 처리된 반면 지자체기금관리 기본법 등 다른 일몰법안 3건은 연장되지 못하고 폐기된다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "'공기관 3% 청년 의무고용' 법안, 일몰 3시간전 국무회의 통과(종합)",
+    "article_url": "https://www.yna.co.kr/view/AKR20261231160951001",
+    "guid": "https://www.yna.co.kr/view/AKR20261231160951001",
+    "published_at": "2026-12-31T13:31:26+00:00",
+    "published_at_kst": "2026-12-31T22:31:26+09:00",
+    "card_image": "output/20270101-0003-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2027.01.01",
+      "category": "정치 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "공공기관 청년 의무고용 법안 등 5건 국무회의 통과",
+      "facts": [
+        "정부는 임시국무회의를 열어 청년고용촉진법과 예금자보호법 및 지방세기본법 등 법률안 5건을 심의 및 의결했다.",
+        "청년고용촉진법은 공공기관과 지방공기업이 매년 정원의 3퍼센트 이상을 청년으로 고용할 의무를 규정하고 있다.",
+        "지방세기본법 등 일몰법안이 처리된 반면 지자체기금관리 기본법 등 다른 일몰법안 3건은 연장되지 못하고 폐기된다."
+      ],
+      "source": "출처: 연합뉴스 (2026-12-31 22:31 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 1.1(금) 핵심 3줄\n\n공공기관 청년 의무고용 법안 등 5건 국무회의 통과\n\n① 정부는 임시국무회의를 열어 청년고용촉진법과 예금자보호법 및 지방세기본법 등 법률안 5건을 심의 및 의결했다.\n② 청년고용촉진법은 공공기관과 지방공기업이 매년 정원의 3퍼센트 이상을 청년으로 고용할 의무를 규정하고 있다.\n③ 지방세기본법 등 일몰법안이 처리된 반면 지자체기금관리 기본법 등 다른 일몰법안 3건은 연장되지 못하고 폐기된다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2026-12-31 22:31 KST)\n원문: https://www.yna.co.kr/view/AKR20261231160951001\n제목: '공기관 3% 청년 의무고용' 법안, 일몰 3시간전 국무회의 통과(종합)\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261231160951001",
+      "guid:https://www.yna.co.kr/view/akr20261231160951001",
+      "title:공기관3청년의무고용법안일몰3시간전국무회의통과종합"
+    ],
+    "ai_polished": true,
+    "score": 38.27,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20270101-0003-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "MARKETS · ECONOMY",
+    "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "facts": [
+      "Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs.",
+      "The announcement also said the Commerce Department would propose \"additional inclusions to the tariffs on copper derivatives in the coming weeks.\"",
+      "Front-month U.S. copper futures rose 11.32% to $6.097 per pound overnight, and were around 8.2% higher at 7:45 a.m. ET."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "article_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "guid": "108579446",
+    "published_at": "2026-12-31T13:11:15+00:00",
+    "published_at_kst": "2026-12-31T22:11:15+09:00",
+    "card_image": "output/20270101-0003-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "JAN 01, 2027",
+      "category": "MARKETS · ECONOMY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "facts": [
+        "Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs.",
+        "The announcement also said the Commerce Department would propose \"additional inclusions to the tariffs on copper derivatives in the coming weeks.\"",
+        "Front-month U.S. copper futures rose 11.32% to $6.097 per pound overnight, and were around 8.2% higher at 7:45 a.m. ET."
+      ],
+      "source": "Source: CNBC (Dec 31, 2026)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Copper prices surge as Trump puts 15% tariff on refined product\n\n• Copper prices spiked on Thursday after the White House announced a 15%…\n• The announcement also said the Commerce Department would propose…\n• Front-month U.S. copper futures rose 11.32% to $6.097 per pound…",
+    "reply": "Source: CNBC (Dec 31, 2026)\nArticle: https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "guid:108579446",
+      "title:copperpricessurgeastrumpputs15tariffonrefinedproduct"
+    ],
+    "ai_polished": false,
+    "score": 36.98,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
