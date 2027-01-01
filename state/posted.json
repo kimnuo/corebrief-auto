@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T03:31:14.407803+00:00",
+  "updated_at": "2027-01-01T15:34:16.156629+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -841,13 +841,43 @@
       ],
       "selected_at": "2027-01-01T03:31:14.407803+00:00",
       "bundle": "output/20270101-1231-bundle.json"
+    },
+    {
+      "run_id": "20270102-0034",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+      "headline": "국내 5대 금융지주 회장, 올해 경제 성장률 3.1%에서 4% 안팎 예상",
+      "url": "https://www.yna.co.kr/view/AKR20261231112600002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261231112600002",
+        "guid:https://www.yna.co.kr/view/akr20261231112600002",
+        "title:5대금융회장전망4성장ai투자에달렸다코스피최고9000대"
+      ],
+      "selected_at": "2027-01-01T15:34:16.156629+00:00",
+      "bundle": "output/20270102-0034-bundle.json"
+    },
+    {
+      "run_id": "20270102-0034",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "headline": "New York's RAISE Act Takes Effect for Major AI Companies",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "keys": [
+        "url:https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "guid:108579728",
+        "title:openaianthropicgooglemetaandotheraicompanieswillberegulatedundernewyorksraiseactwhichgoesintoeffectjan1"
+      ],
+      "selected_at": "2027-01-01T15:34:16.156629+00:00",
+      "bundle": "output/20270102-0034-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20270101-1231",
-    "generated_at": "2027-01-01T03:31:14.407803+00:00",
-    "bundle": "output/20270101-1231-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261230108600051",
-    "gl_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    "run_id": "20270102-0034",
+    "generated_at": "2027-01-01T15:34:16.156629+00:00",
+    "bundle": "output/20270102-0034-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261231112600002",
+    "gl_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
   }
 }

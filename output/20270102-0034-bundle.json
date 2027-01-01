@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20270102-0034",
+  "generated_at": "2027-01-01T15:34:16.156629+00:00",
+  "generated_at_kst": "2027-01-02T00:34:16.156629+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "국내 5대 금융지주 회장, 올해 경제 성장률 3.1%에서 4% 안팎 예상",
+    "facts": [
+      "국내 5대 금융지주 회장은 올해 우리나라의 실질 국내총생산 증가율을 낮게는 3.1%, 높게는 4% 안팎으로 예상했다.",
+      "이재근 KB금융지주 회장과 임종룡 우리금융지주 회장은 4% 안팎의 성장을 제시해 한국은행 전망치에 가장 근접했다.",
+      "진옥동 신한금융지주 회장과 함영주 하나금융지주 회장은 올해 성장률을 3%대 후반으로 전망했다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+    "article_url": "https://www.yna.co.kr/view/AKR20261231112600002",
+    "guid": "https://www.yna.co.kr/view/AKR20261231112600002",
+    "published_at": "2026-12-31T21:01:01+00:00",
+    "published_at_kst": "2027-01-01T06:01:01+09:00",
+    "card_image": "output/20270102-0034-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2027.01.02",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "국내 5대 금융지주 회장, 올해 경제 성장률 3.1%에서 4% 안팎 예상",
+      "facts": [
+        "국내 5대 금융지주 회장은 올해 우리나라의 실질 국내총생산 증가율을 낮게는 3.1%, 높게는 4% 안팎으로 예상했다.",
+        "이재근 KB금융지주 회장과 임종룡 우리금융지주 회장은 4% 안팎의 성장을 제시해 한국은행 전망치에 가장 근접했다.",
+        "진옥동 신한금융지주 회장과 함영주 하나금융지주 회장은 올해 성장률을 3%대 후반으로 전망했다."
+      ],
+      "source": "출처: 연합뉴스 (2027-01-01 06:01 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 1.2(토) 핵심 3줄\n\n국내 5대 금융지주 회장, 올해 경제 성장률 3.1%에서 4% 안팎 예상\n\n① 국내 5대 금융지주 회장은 올해 우리나라의 실질 국내총생산 증가율을 낮게는 3.1%, 높게는 4% 안팎으로 예상했다.\n② 이재근 KB금융지주 회장과 임종룡 우리금융지주 회장은 4% 안팎의 성장을 제시해 한국은행 전망치에 가장 근접했다.\n③ 진옥동 신한금융지주 회장과 함영주 하나금융지주 회장은 올해 성장률을 3%대 후반으로 전망했다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2027-01-01 06:01 KST)\n원문: https://www.yna.co.kr/view/AKR20261231112600002\n제목: ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261231112600002",
+      "guid:https://www.yna.co.kr/view/akr20261231112600002",
+      "title:5대금융회장전망4성장ai투자에달렸다코스피최고9000대"
+    ],
+    "ai_polished": true,
+    "score": 45.3,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20270102-0034-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "AI · TECH",
+    "headline": "New York's RAISE Act Takes Effect for Major AI Companies",
+    "facts": [
+      "New York State's RAISE Act went into effect on Friday with stricter safety incident reporting requirements for major AI model developers.",
+      "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence have registered as large frontier developers subject to the law.",
+      "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery."
+    ],
+    "source_name": "CNBC",
+    "article_title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "article_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "guid": "108579728",
+    "published_at": "2027-01-01T11:00:01+00:00",
+    "published_at_kst": "2027-01-01T20:00:01+09:00",
+    "card_image": "output/20270102-0034-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "JAN 02, 2027",
+      "category": "AI · TECH",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "New York's RAISE Act Takes Effect for Major AI Companies",
+      "facts": [
+        "New York State's RAISE Act went into effect on Friday with stricter safety incident reporting requirements for major AI model developers.",
+        "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence have registered as large frontier developers subject to the law.",
+        "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery."
+      ],
+      "source": "Source: CNBC (Jan 01, 2027)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "New York's RAISE Act Takes Effect for Major AI Companies\n\n• New York State's RAISE Act went into effect on Friday with stricter…\n• Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence…\n• The law requires AI companies to report critical safety incidents to…",
+    "reply": "Source: CNBC (Jan 01, 2027)\nArticle: https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "guid:108579728",
+      "title:openaianthropicgooglemetaandotheraicompanieswillberegulatedundernewyorksraiseactwhichgoesintoeffectjan1"
+    ],
+    "ai_polished": true,
+    "score": 53.71,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
