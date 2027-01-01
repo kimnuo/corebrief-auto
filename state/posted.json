@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:03:31.380496+00:00",
+  "updated_at": "2027-01-01T03:31:14.407803+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -811,13 +811,43 @@
       ],
       "selected_at": "2026-12-31T15:03:31.380496+00:00",
       "bundle": "output/20270101-0003-bundle.json"
+    },
+    {
+      "run_id": "20270101-1231",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "BNK금융, 국산 AI 반도체 탑재 서버 도입…AI 활용 확대",
+      "headline": "BNK금융그룹, 국산 AI 반도체 탑재 서버 도입",
+      "url": "https://www.yna.co.kr/view/AKR20261230108600051",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261230108600051",
+        "guid:https://www.yna.co.kr/view/akr20261230108600051",
+        "title:bnk금융국산ai반도체탑재서버도입ai활용확대"
+      ],
+      "selected_at": "2027-01-01T03:31:14.407803+00:00",
+      "bundle": "output/20270101-1231-bundle.json"
+    },
+    {
+      "run_id": "20270101-1231",
+      "platform": "gl",
+      "source": "BBC",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "headline": "US raises tariffs on Canadian vehicles and parts by 10 percent",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "keys": [
+        "url:https://bbc.co.uk/news/articles/cxr556j571y1o",
+        "guid:https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+        "title:trumpraisesusautotariffsoncanadaintradewarescalation"
+      ],
+      "selected_at": "2027-01-01T03:31:14.407803+00:00",
+      "bundle": "output/20270101-1231-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20270101-0003",
-    "generated_at": "2026-12-31T15:03:31.380496+00:00",
-    "bundle": "output/20270101-0003-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261231160951001",
-    "gl_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    "run_id": "20270101-1231",
+    "generated_at": "2027-01-01T03:31:14.407803+00:00",
+    "bundle": "output/20270101-1231-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261230108600051",
+    "gl_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
   }
 }
