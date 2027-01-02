@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T03:04:44.863695+00:00",
+  "updated_at": "2027-01-02T14:15:12.207163+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -901,13 +901,43 @@
       ],
       "selected_at": "2027-01-02T03:04:44.863695+00:00",
       "bundle": "output/20270102-1204-bundle.json"
+    },
+    {
+      "run_id": "20270102-2315",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+      "headline": "국내 5대 금융지주 회장 금리 및 환율 전망",
+      "url": "https://www.yna.co.kr/view/AKR20261231142000002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261231142000002",
+        "guid:https://www.yna.co.kr/view/akr20261231142000002",
+        "title:5대금융회장전망금리12차례더오를듯환율1300원대"
+      ],
+      "selected_at": "2027-01-02T14:15:12.207163+00:00",
+      "bundle": "output/20270102-2315-bundle.json"
+    },
+    {
+      "run_id": "20270102-2315",
+      "platform": "gl",
+      "source": "BBC",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "headline": "President Trump orders military actions in Cuba and Iran",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "keys": [
+        "url:https://bbc.co.uk/news/articles/cmkggry0lkxgo",
+        "guid:https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#3",
+        "title:analysistrumpreignitesiranwarandreadiesforfightwithcongress"
+      ],
+      "selected_at": "2027-01-02T14:15:12.207163+00:00",
+      "bundle": "output/20270102-2315-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20270102-1204",
-    "generated_at": "2027-01-02T03:04:44.863695+00:00",
-    "bundle": "output/20270102-1204-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261231145500002",
-    "gl_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    "run_id": "20270102-2315",
+    "generated_at": "2027-01-02T14:15:12.207163+00:00",
+    "bundle": "output/20270102-2315-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261231142000002",
+    "gl_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
   }
 }
