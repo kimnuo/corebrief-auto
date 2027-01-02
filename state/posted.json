@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:34:16.156629+00:00",
+  "updated_at": "2027-01-02T03:04:44.863695+00:00",
   "posted": [
     {
       "run_id": "20261223-0951",
@@ -871,13 +871,43 @@
       ],
       "selected_at": "2027-01-01T15:34:16.156629+00:00",
       "bundle": "output/20270102-0034-bundle.json"
+    },
+    {
+      "run_id": "20270102-1204",
+      "platform": "kr",
+      "source": "연합뉴스",
+      "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+      "headline": "2027년 한국 경제 반도체 호황과 수출 호조로 4% 성장 전망",
+      "url": "https://www.yna.co.kr/view/AKR20261231145500002",
+      "keys": [
+        "url:https://yna.co.kr/view/AKR20261231145500002",
+        "guid:https://www.yna.co.kr/view/akr20261231145500002",
+        "title:새해한국경제반도체날개달고4성장내다본다"
+      ],
+      "selected_at": "2027-01-02T03:04:44.863695+00:00",
+      "bundle": "output/20270102-1204-bundle.json"
+    },
+    {
+      "run_id": "20270102-1204",
+      "platform": "gl",
+      "source": "CNBC",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "headline": "Trump raises tariffs on Canadian passenger vehicles to 35 percent",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "keys": [
+        "url:https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "guid:108579775",
+        "title:trumphikescanadaautotariffsto35"
+      ],
+      "selected_at": "2027-01-02T03:04:44.863695+00:00",
+      "bundle": "output/20270102-1204-bundle.json"
     }
   ],
   "last_run": {
-    "run_id": "20270102-0034",
-    "generated_at": "2027-01-01T15:34:16.156629+00:00",
-    "bundle": "output/20270102-0034-bundle.json",
-    "kr_url": "https://www.yna.co.kr/view/AKR20261231112600002",
-    "gl_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    "run_id": "20270102-1204",
+    "generated_at": "2027-01-02T03:04:44.863695+00:00",
+    "bundle": "output/20270102-1204-bundle.json",
+    "kr_url": "https://www.yna.co.kr/view/AKR20261231145500002",
+    "gl_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
   }
 }

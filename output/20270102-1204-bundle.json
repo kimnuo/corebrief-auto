@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "run_id": "20270102-1204",
+  "generated_at": "2027-01-02T03:04:44.863695+00:00",
+  "generated_at_kst": "2027-01-02T12:04:44.863695+09:00",
+  "dry_run": false,
+  "kr": {
+    "platform": "threads",
+    "account": "@corebrief_kr",
+    "theme": "kr",
+    "language": "ko",
+    "category": "경제 · 정책",
+    "headline": "2027년 한국 경제 반도체 호황과 수출 호조로 4% 성장 전망",
+    "facts": [
+      "2027년 한국 경제는 인공지능 투자 확대에 따른 반도체 호황과 수출 호조로 높은 성장세를 이어갈 것으로 기대된다.",
+      "경제연구 기관장 6명은 인공지능 투자에 따른 반도체 경기가 적어도 내년까지 흔들림 없이 이어질 것이라는 점에서 의견이 일치했다.",
+      "증권가는 삼성전자와 SK하이닉스의 올해 영업이익이 각각 600조원과 460조원을 웃돌 것으로 전망하고 있다."
+    ],
+    "source_name": "연합뉴스",
+    "article_title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+    "article_url": "https://www.yna.co.kr/view/AKR20261231145500002",
+    "guid": "https://www.yna.co.kr/view/AKR20261231145500002",
+    "published_at": "2026-12-31T20:35:03+00:00",
+    "published_at_kst": "2027-01-01T05:35:03+09:00",
+    "card_image": "output/20270102-1204-kr.png",
+    "card_config": {
+      "theme": "kr",
+      "logo": "assets/logo-kr.png",
+      "brand": "코어브리프",
+      "brand_sub": "데일리 팩트 · AI 브리핑",
+      "date": "2027.01.02",
+      "category": "경제 · 정책",
+      "kicker": "핵심 3줄 요약",
+      "headline": "2027년 한국 경제 반도체 호황과 수출 호조로 4% 성장 전망",
+      "facts": [
+        "2027년 한국 경제는 인공지능 투자 확대에 따른 반도체 호황과 수출 호조로 높은 성장세를 이어갈 것으로 기대된다.",
+        "경제연구 기관장 6명은 인공지능 투자에 따른 반도체 경기가 적어도 내년까지 흔들림 없이 이어질 것이라는 점에서 의견이 일치했다.",
+        "증권가는 삼성전자와 SK하이닉스의 올해 영업이익이 각각 600조원과 460조원을 웃돌 것으로 전망하고 있다."
+      ],
+      "source": "출처: 연합뉴스 (2027-01-01 05:35 KST)",
+      "disclaimer": "사실 기반 요약 · 해석 배제",
+      "cta": "구독: corebriefkr.substack.com"
+    },
+    "caption": "코어브리프 | 1.2(토) 핵심 3줄\n\n2027년 한국 경제 반도체 호황과 수출 호조로 4% 성장 전망\n\n① 2027년 한국 경제는 인공지능 투자 확대에 따른 반도체 호황과 수출 호조로 높은 성장세를 이어갈 것으로 기대된다.\n② 경제연구 기관장 6명은 인공지능 투자에 따른 반도체 경기가 적어도 내년까지 흔들림 없이 이어질 것이라는 점에서 의견이 일치했다.\n③ 증권가는 삼성전자와 SK하이닉스의 올해 영업이익이 각각 600조원과 460조원을 웃돌 것으로 전망하고 있다.\n\n사실 기반 요약 · 해석 배제\n구독: https://corebriefkr.substack.com/subscribe",
+    "reply": "출처: 연합뉴스 (2027-01-01 05:35 KST)\n원문: https://www.yna.co.kr/view/AKR20261231145500002\n제목: 새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다\n구독: https://corebriefkr.substack.com/subscribe",
+    "subscribe_url": "https://corebriefkr.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://yna.co.kr/view/AKR20261231145500002",
+      "guid:https://www.yna.co.kr/view/akr20261231145500002",
+      "title:새해한국경제반도체날개달고4성장내다본다"
+    ],
+    "ai_polished": true,
+    "score": 39.51,
+    "publish": {
+      "threads": {
+        "state": "pending"
+      }
+    },
+    "card_image_jpg": "output/20270102-1204-kr.jpg"
+  },
+  "gl": {
+    "platform": "x",
+    "account": "@CoreBrief_gl",
+    "theme": "gl",
+    "language": "en",
+    "category": "WORLD · POLICY",
+    "headline": "Trump raises tariffs on Canadian passenger vehicles to 35 percent",
+    "facts": [
+      "President Donald Trump signed a proclamation on Thursday increasing tariffs on Canadian passenger vehicles from 25% to 35%.",
+      "The White House stated the action responds to Canadian actions undermining the national security of the American automotive industry.",
+      "Prime Minister Mark Carney called the tariffs entirely unjustified and stated they violate the trilateral trade deal."
+    ],
+    "source_name": "CNBC",
+    "article_title": "Trump hikes Canada auto tariffs to 35%",
+    "article_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "guid": "108579775",
+    "published_at": "2026-12-31T23:22:08+00:00",
+    "published_at_kst": "2027-01-01T08:22:08+09:00",
+    "card_image": "output/20270102-1204-gl.png",
+    "card_config": {
+      "theme": "gl",
+      "logo": "assets/logo-gl.png",
+      "brand": "CoreBrief Global",
+      "brand_sub": "Fact-based AI & World Brief",
+      "date": "JAN 02, 2027",
+      "category": "WORLD · POLICY",
+      "kicker": "3-BULLET BRIEF",
+      "headline": "Trump raises tariffs on Canadian passenger vehicles to 35 percent",
+      "facts": [
+        "President Donald Trump signed a proclamation on Thursday increasing tariffs on Canadian passenger vehicles from 25% to 35%.",
+        "The White House stated the action responds to Canadian actions undermining the national security of the American automotive industry.",
+        "Prime Minister Mark Carney called the tariffs entirely unjustified and stated they violate the trilateral trade deal."
+      ],
+      "source": "Source: CNBC (Jan 01, 2027)",
+      "disclaimer": "Facts only · Primary source linked",
+      "cta": "corebriefgl.substack.com"
+    },
+    "caption": "Trump raises tariffs on Canadian passenger vehicles to 35 percent\n\n• President Donald Trump signed a proclamation on Thursday increasing…\n• The White House stated the action responds to Canadian actions…\n• Prime Minister Mark Carney called the tariffs entirely unjustified and…",
+    "reply": "Source: CNBC (Jan 01, 2027)\nArticle: https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html\nSubscribe: https://corebriefgl.substack.com/subscribe",
+    "subscribe_url": "https://corebriefgl.substack.com/subscribe",
+    "dedup_keys": [
+      "url:https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "guid:108579775",
+      "title:trumphikescanadaautotariffsto35"
+    ],
+    "ai_polished": true,
+    "score": 30.24,
+    "publish": {
+      "x": {
+        "state": "pending"
+      }
+    }
+  }
+}
